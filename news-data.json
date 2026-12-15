@@ -1,10 +1,458 @@
 [
   {
-    "title": "Nvidia futures funding can run all weekend on Kraken. Coinbase’s rules pause it",
-    "link": "https://cryptoslate.com/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it/",
-    "date": "2026-12-14T18:00:58.000Z",
+    "title": "Cloud security: Credentials can be rotated, but trust can't",
+    "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "date": "2026-12-15T15:01:11.000Z",
+    "source": "Bleeping Computer",
+    "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insuff..."
+  },
+  {
+    "title": "Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed",
+    "link": "https://cryptoslate.com/bitcoin-fell-below-44000-while-nasdaqs-ibit-options-were-closed/",
+    "date": "2026-12-15T15:00:10.000Z",
     "source": "CryptoSlate",
-    "summary": "Bitnomial can carry Friday’s rate and settlement price through Sunday’s reopening, when both futures can reprice.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what ..."
+    "summary": "Japan’s inflation report will land during Thursday’s U.S. equity postmarket, 15 hours before Nasdaq reopens options on BlackRock’s Bitcoin ETF.\nRead the full story on CryptoSlate\nUnderstand the crypto..."
+  },
+  {
+    "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
+    "link": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
+    "date": "2026-12-15T14:55:50.000Z",
+    "source": "Coindesk",
+    "summary": "Strategy has been forced to sell its common stock to defend STRC, while bitcoin purchases have slowed to a trickle...."
+  },
+  {
+    "title": "How Crypto Payments Make It Easy for Businesses to Serve Global Customers",
+    "link": "https://cryptopotato.com/how-crypto-payments-make-it-easy-for-businesses-to-serve-global-customers/",
+    "date": "2026-12-15T14:35:03.000Z",
+    "source": "CryptoPotato",
+    "summary": "In today’s competitive business environment, many businesses look for ways to reach more customers around the world. But attracting customers is one thing; making it easy for them to pay for products ..."
+  },
+  {
+    "title": "Two XRP Launches in Five Days: Uphold Rolls Out In-App DeFi Yield Using Flare’s FXRP",
+    "link": "https://cryptopotato.com/two-xrp-launches-in-five-days-uphold-rolls-out-in-app-defi-yield-using-flares-fxrp/",
+    "date": "2026-12-15T14:30:32.000Z",
+    "source": "CryptoPotato",
+    "summary": "Uphold's XRP-Backed Loans cap borrowing at 55% of the XRP's value and $200,000, with liquidation once a health score drops below 1...."
+  },
+  {
+    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+    "date": "2026-12-15T14:27:17.000Z",
+    "source": "The Hacker News",
+    "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.\n\nThe iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved ..."
+  },
+  {
+    "title": "Solana takes another major step toward quantum resistance ahead of its March 2027 deadline",
+    "link": "https://cryptoslate.com/solana-takes-another-major-step-toward-quantum-resistance-ahead-of-its-march-2027-deadline/",
+    "date": "2026-12-15T14:00:49.000Z",
+    "source": "CryptoSlate",
+    "summary": "Squads has shown Falcon-512 approvals on mainnet, and an open proposal would let fee payers use post-quantum signatures.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter an..."
+  },
+  {
+    "title": "Treasury's financial surveillance dragnet just hit a wall",
+    "link": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
+    "date": "2026-12-15T14:00:00.000Z",
+    "source": "Coindesk",
+    "summary": "Fighting crime is important, but sacrificing the principles that make this country great is not the way to do it, writes CATO Institute’s Nicholas Anthony...."
+  },
+  {
+    "title": "IT impersonators hack Austin Health and other key Victorian health services",
+    "link": "https://databreaches.net/2026/12/15/it-impersonators-hack-austin-health-and-other-key-victorian-health-services/",
+    "date": "2026-12-15T13:49:44.000Z",
+    "source": "DataBreaches.net",
+    "summary": "Alexander Darling reports: Hackers have gained unauthorised access to the systems of Melbourne’s Austin Health, after impersonating IT staff and convincing employees to provide access. A Department of..."
+  },
+  {
+    "title": "Suspected cyber incident disrupts Bothwell patient portal in Missouri",
+    "link": "https://databreaches.net/2026/12/15/suspected-cyber-incident-disrupts-bothwell-patient-portal-in-missouri/",
+    "date": "2026-12-15T13:49:37.000Z",
+    "source": "DataBreaches.net",
+    "summary": "DysruptionHub reports: Bothwell Regional Health Center took its patient portal offline in Sedalia, Missouri, while investigating a possible cyber threat, cutting off online access to test results and ..."
+  },
+  {
+    "title": "Insurance giants MetLife and Mutual of Omaha reveal breaches",
+    "link": "https://databreaches.net/2026/12/15/insurance-giants-metlife-and-mutual-of-omaha-reveal-breaches/",
+    "date": "2026-12-15T13:49:30.000Z",
+    "source": "DataBreaches.net",
+    "summary": "CNA reports: MetLife said on Tuesday a data breach last month exposed certain information within its US group benefits portals, making it the latest in a string of cyberattacks on life insurers in rec..."
+  },
+  {
+    "title": "Cyberattack on Spanish payment platform may have exposed data from 500,000 bank cards",
+    "link": "https://databreaches.net/2026/12/15/cyberattack-on-spanish-payment-platform-may-have-exposed-data-from-500000-bank-cards/",
+    "date": "2026-12-15T13:49:17.000Z",
+    "source": "DataBreaches.net",
+    "summary": "Alyssa McMurtry reports: A cyberattack on Spanish payment platform Redsys during Cyber Monday may have exposed the financial details of around 500,000 bank cards, Spanish media reported late Monday. T..."
+  },
+  {
+    "title": "Nine state Affordable Care Act marketplaces went down amid possible cyberattack",
+    "link": "https://databreaches.net/2026/12/15/nine-state-affordable-care-act-marketplaces-went-down-amid-possible-cyberattack/",
+    "date": "2026-12-15T13:49:07.000Z",
+    "source": "DataBreaches.net",
+    "summary": "Elizabeth Casolo reports: Nine state ACA marketplaces went dark starting the evening of Dec. 10 amid a possible cyberattack on technology vendor Vimo, according to a Dec. 11 report from The Wall Stree..."
+  },
+  {
+    "title": "U.S. v. Amazon.com, Inc.: Stipulated Order For Permanent Injunction, Civil Penalty Judgment, and Other Relief",
+    "link": "https://databreaches.net/2026/12/15/u-s-v-amazon-com-inc-stipulated-order-for-permanent-injunction-civil-penalty-judgment-and-other-relief/",
+    "date": "2026-12-15T13:48:53.000Z",
+    "source": "DataBreaches.net",
+    "summary": "The Federal Trade Commission took enforcement action against Amazon regarding its response to requests from identity theft victims. The stipulated order provides the background, what Amazon must do go..."
+  },
+  {
+    "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
+    "link": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
+    "date": "2026-12-15T13:03:45.000Z",
+    "source": "Coindesk",
+    "summary": "Kraken’s parent Payward sold its Class B units in NCTK Sponsor for $8,333, stepping back from KRAKacquisition Corp (KRAQ)...."
+  },
+  {
+    "title": "4 Reasons Why Bitcoin (BTC) Plunged Below $44K Today",
+    "link": "https://cryptopotato.com/4-reasons-why-bitcoin-btc-plunged-below-44k-today/",
+    "date": "2026-12-15T13:00:27.000Z",
+    "source": "CryptoPotato",
+    "summary": "The ETFs are back in the red, while a Fed President said more hikes are coming next year...."
+  },
+  {
+    "title": "Bitcoin crashes below $45,000 as Hyperliquid whales bet on further downside",
+    "link": "https://cryptoslate.com/bitcoin-crashes-below-45000-as-hyperliquid-whales-bet-on-further-downside/",
+    "date": "2026-12-15T12:50:06.000Z",
+    "source": "CryptoSlate",
+    "summary": "Corvan and Liqwall each counted about $121 million on the venue, with different daily totals putting its share at 45% to about 50%.\nRead the full story on CryptoSlate\nUnderstand the crypto stories tha..."
+  },
+  {
+    "title": "Important Ripple News and XRP Price Update: December 15",
+    "link": "https://cryptopotato.com/important-ripple-news-and-xrp-price-update-december-15/",
+    "date": "2026-12-15T12:40:48.000Z",
+    "source": "CryptoPotato",
+    "summary": "Here are some of the biggest Ripple-related headlines as of late...."
+  },
+  {
+    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+    "date": "2026-12-15T12:40:00.000Z",
+    "source": "The Hacker News",
+    "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts mak..."
+  },
+  {
+    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "date": "2026-12-15T12:35:00.000Z",
+    "source": "The Hacker News",
+    "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE..."
+  },
+  {
+    "title": "NOWPayments Adds Merchant-Defined Crypto Payment Security Rules for Payouts",
+    "link": "https://cryptopotato.com/nowpayments-adds-merchant-defined-crypto-payment-security-rules-for-payouts/",
+    "date": "2026-12-15T12:34:59.000Z",
+    "source": "CryptoPotato",
+    "summary": "[PRESS RELEASE – Tallinn, Estonia, December 15th, 2026] Businesses set their own payout security rules once. NOWPayments handles the checks as payout volumes grow. NOWPayments now can enforce merchant..."
+  },
+  {
+    "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
+    "link": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
+    "date": "2026-12-15T12:15:00.000Z",
+    "source": "Coindesk",
+    "summary": "Your day-ahead look for Dec. 15, 2026..."
+  },
+  {
+    "title": "Bloomberg Analyst’s $10,000 Bitcoin Crash Call Would Leave Saylor’s Strategy $56B Underwater",
+    "link": "https://www.ccn.com/news/crypto/bloomberg-10000-bitcoin-crash-michael-saylors-strategy-56b/",
+    "date": "2026-12-15T11:47:16.000Z",
+    "source": "CNN.com - Crypto News",
+    "summary": "Bloomberg Intelligence strategist Mike McGlone believes Bitcoin’s decline could foreshadow a wider stock market crash. A fall to $10,000 would leave Strategy’s Bitcoin holdings worth…..."
+  },
+  {
+    "title": "Bitcoin’s quantum migration has a 1.7 million BTC problem",
+    "link": "https://cryptoslate.com/bitcoins-quantum-migration-has-a-1-7-million-btc-problem/",
+    "date": "2026-12-15T11:30:48.000Z",
+    "source": "CryptoSlate",
+    "summary": "Previously spent addresses accounted for about 91% of the 30-day decline, while nearly 1.7 million BTC stayed in pay-to-public-key outputs.\nRead the full story on CryptoSlate\nUnderstand the crypto sto..."
+  },
+  {
+    "title": "Woolworths reports $180 million sales loss after cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+    "date": "2026-12-15T11:14:19.000Z",
+    "source": "Bleeping Computer",
+    "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]..."
+  },
+  {
+    "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+    "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+    "date": "2026-12-15T11:00:00.000Z",
+    "source": "The Hacker News",
+    "summary": "TL;DR:\n\n\n  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyo..."
+  },
+  {
+    "title": "Crypto Hack Losses Hit Record $9 Billion in 2026, North Korea Linked to 83%",
+    "link": "https://www.ccn.com/news/crypto/2026-crypto-hack-losses-north-korea/",
+    "date": "2026-12-15T10:47:16.000Z",
+    "source": "CNN.com - Crypto News",
+    "summary": "Crypto hack losses reached a record of nearly $9 billion through Dec. 7, 2026, up by 210% from 2025, according to TRM Labs. TRM attributed…..."
+  },
+  {
+    "title": "Live updates: Bitcoin trading near $45,000, recovering from overnight plunge",
+    "link": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+    "date": "2026-12-15T10:46:49.000Z",
+    "source": "Coindesk",
+    "summary": "U.S. stocks are set to rebound from big losses on Monday, while crypto remains under pressure...."
+  },
+  {
+    "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
+    "link": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
+    "date": "2026-12-15T10:21:44.000Z",
+    "source": "Coindesk",
+    "summary": "Amazon and Meta secured longer payment terms as they develop alternatives to Nvidia’s chips and face pressure over rising AI spending...."
+  },
+  {
+    "title": "Trezor says thousands more customers were exposed but its website still tells some they are safe",
+    "link": "https://cryptoslate.com/trezor-says-thousands-more-customers-were-exposed-but-its-website-still-tells-some-they-are-safe/",
+    "date": "2026-12-15T10:20:51.000Z",
+    "source": "CryptoSlate",
+    "summary": "Trezor says data from some orders placed through Dec. 4 was exposed, despite a Nov. 7 cutoff in the same notice.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what t..."
+  },
+  {
+    "title": "Pi Network (PI) Plunges 15%, Bitcoin (BTC) Loses $45K: Market Watch",
+    "link": "https://cryptopotato.com/pi-network-pi-plunges-15-bitcoin-btc-loses-45k-market-watch/",
+    "date": "2026-12-15T10:00:52.000Z",
+    "source": "CryptoPotato",
+    "summary": "The crypto market has once again turned into a sea of red...."
+  },
+  {
+    "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+    "date": "2026-12-15T09:54:27.000Z",
+    "source": "Bleeping Computer",
+    "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]..."
+  },
+  {
+    "title": "Ripple Joins G20 Stablecoin Debate as Questions Mount Over XRP’s Future",
+    "link": "https://www.ccn.com/news/crypto/ripple-joins-g20-stablecoin-debate-as-questions-mount-over-xrps-future/",
+    "date": "2026-12-15T09:47:16.000Z",
+    "source": "CNN.com - Crypto News",
+    "summary": "Two Ripple representatives contributed to a report urging G20 policymakers to coordinate global stablecoin regulations. Ripple CEO Brad Garlinghouse has previously acknowledged that stablecoins could…..."
+  },
+  {
+    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+    "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+    "date": "2026-12-15T09:27:30.000Z",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.\n\nThe worm, according to ESET, ex..."
+  },
+  {
+    "title": "The next generation of crypto speculators may no longer need altcoins",
+    "link": "https://cryptoslate.com/the-next-generation-of-crypto-speculators-may-no-longer-need-altcoins/",
+    "date": "2026-12-15T09:10:52.000Z",
+    "source": "CryptoSlate",
+    "summary": "Among young adults in a matched Fed sample, 34 began reporting crypto investment in 2025 and 34 stopped.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch ..."
+  },
+  {
+    "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+    "date": "2026-12-15T08:55:30.000Z",
+    "source": "Bleeping Computer",
+    "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]..."
+  },
+  {
+    "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+    "date": "2026-12-15T08:47:51.000Z",
+    "source": "Bleeping Computer",
+    "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]..."
+  },
+  {
+    "title": "Arthur Hayes Warns Bitcoin ‘Needs More Pain’ Before Christmas Buying Opportunity",
+    "link": "https://www.ccn.com/news/crypto/bitcoin-40k-arthur-hayes-pain-christmas-buying-opportunity/",
+    "date": "2026-12-15T08:47:17.000Z",
+    "source": "CNN.com - Crypto News",
+    "summary": "Arthur Hayes expects Bitcoin to revisit $41,000 before a potential year-end buying opportunity. The BitMEX co-founder believes a deeper AI stock sell-off could force the…..."
+  },
+  {
+    "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+    "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+    "date": "2026-12-15T08:46:42.000Z",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers.\n\nThe add-ons, availab..."
+  },
+  {
+    "title": "3 Setbacks Hit Prediction Markets in a Single Day",
+    "link": "https://cryptopotato.com/3-setbacks-hit-prediction-markets-in-a-single-day/",
+    "date": "2026-12-15T08:35:30.000Z",
+    "source": "CryptoPotato",
+    "summary": "New York's attorney general maintains that betting on sports is gambling whether it happens in a casino or on a prediction market...."
+  },
+  {
+    "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
+    "link": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
+    "date": "2026-12-15T07:53:16.000Z",
+    "source": "Coindesk",
+    "summary": "A technique suggested by MIT could help quantum computers overcome the noise that stand in the way of practical machines...."
+  },
+  {
+    "title": "Clavicular Scraps Bitcoin Creator Reveal, Faces Backlash Over Satoshi Claim",
+    "link": "https://www.ccn.com/news/crypto/clavicular-bitcoin-creator-reveal-backlash-satoshi-claim/",
+    "date": "2026-12-15T07:37:18.000Z",
+    "source": "CNN.com - Crypto News",
+    "summary": "Clavicular dropped his promise to identify Bitcoin creator Satoshi Nakamoto less than a week after making it. The streamer cited a private message from someone…..."
+  },
+  {
+    "title": "Bittensor’s answer to quantum computing creates a new centralization risk for TAO holders",
+    "link": "https://cryptoslate.com/bittensors-answer-to-quantum-computing-creates-a-new-centralization-risk-for-tao-holders/",
+    "date": "2026-12-15T07:30:57.000Z",
+    "source": "CryptoSlate",
+    "summary": "Root can halt legacy spending and assign replacement keys, while owners with compatible proofs have a way to regain access themselves.\nRead the full story on CryptoSlate\nUnderstand the crypto stories ..."
+  },
+  {
+    "title": "Barnes & Noble discloses data breach exposing customer info",
+    "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+    "date": "2026-12-15T07:29:12.000Z",
+    "source": "Bleeping Computer",
+    "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]..."
+  },
+  {
+    "title": "Bitcoin Price Tanks Toward $44K as Liquidations Top $660M",
+    "link": "https://cryptopotato.com/bitcoin-price-tanks-toward-44k-as-liquidations-top-660m/",
+    "date": "2026-12-15T06:10:22.000Z",
+    "source": "CryptoPotato",
+    "summary": "Over 130,000 traders were wrecked on a daily scale...."
+  },
+  {
+    "title": "Polymarket Launches $50,000 Pre-IPO Trading Competition",
+    "link": "https://cryptopotato.com/polymarket-launches-50000-pre-ipo-trading-competition/",
+    "date": "2026-12-15T05:59:16.000Z",
+    "source": "CryptoPotato",
+    "summary": "[PRESS RELEASE – New York, United States, December 15th, 2026] From December 14 to 23, traders compete for $50,000 on Polymarket’s Pre-IPO perpetual futures, with volume on OpenAI, Databricks, Perplex..."
+  },
+  {
+    "title": "Chinese PhD student claims he cracked an AI architecture that could help robots learn and act",
+    "link": "https://cryptoslate.com/chinese-phd-student-claims-he-cracked-an-ai-architecture-that-could-help-robots-learn-and-act/",
+    "date": "2026-12-15T05:20:27.000Z",
+    "source": "CryptoSlate",
+    "summary": "His published robotics experiments give researchers a baseline for judging what a release would add.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next..."
+  },
+  {
+    "title": "XRPL Records Fastest Network Upgrade as 100% of dUNL Validators Adopt Version 3.5.0",
+    "link": "https://cryptopotato.com/xrpl-records-fastest-network-upgrade-as-100-of-dunl-validators-adopt-version-3-5-0/",
+    "date": "2026-12-15T04:59:04.000Z",
+    "source": "CryptoPotato",
+    "summary": "The upgrade includes fixes affecting AMM liquidity tokens, escrow conditions, payment channels, and multi-purpose token calculations...."
+  },
+  {
+    "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+    "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+    "date": "2026-12-15T04:42:43.000Z",
+    "source": "Coindesk",
+    "summary": "Bitcoin slid below $44,000 as the dollar's continued rally signaled tighter global financial conditions...."
+  },
+  {
+    "title": "Bitcoin home miners could bypass mining pools with a new proposal",
+    "link": "https://cryptoslate.com/bitcoin-home-miners-could-bypass-mining-pools-with-a-new-proposal/",
+    "date": "2026-12-15T03:10:25.000Z",
+    "source": "CryptoSlate",
+    "summary": "Stratum Local gives compatible rigs a way to mine from their operator’s own block template, with Bitaxe tests and an experimental Avalon client.\nRead the full story on CryptoSlate\nUnderstand the crypt..."
+  },
+  {
+    "title": "Businesses using multiple AI models may be diversifying less than they think",
+    "link": "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/",
+    "date": "2026-12-15T01:50:57.000Z",
+    "source": "CryptoSlate",
+    "summary": "Google is adding Claude to its business assistant as a preprint finds 18 direct data or labor suppliers shared by Google and OpenAI.\nRead the full story on CryptoSlate\nUnderstand the crypto stories th..."
+  },
+  {
+    "title": "FTC Rescinds Policy Statement On Breaches Suffered By Health Apps",
+    "link": "https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/",
+    "date": "2026-12-15T01:14:25.000Z",
+    "source": "DataBreaches.net",
+    "summary": "Carolyn V. Metnick, Megan Miller, and Michael D. Sutton or Sheppard, Mullin, Richter & Hampton LLP write: The Federal Trade Commission (“FTC”) recently reiterated that the Health Breach Notification R..."
+  },
+  {
+    "title": "RU: Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+    "link": "https://databreaches.net/2026/12/14/ru-moscow-film-school-suspends-instructor-after-hackers-expose-sexual-harassment-allegations/",
+    "date": "2026-12-15T01:09:54.000Z",
+    "source": "DataBreaches.net",
+    "summary": "Daryna Antoniiuk reports: A Moscow film school has suspended one of its instructors and launched an internal investigation after hackers defaced its website over the weekend with accusations that the ..."
+  },
+  {
+    "title": "Barnes & Noble warns customers of data breach",
+    "link": "https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/",
+    "date": "2026-12-15T01:08:44.000Z",
+    "source": "DataBreaches.net",
+    "summary": "Carlos Robles reports: Barnes & Noble has warned customers that their personal information and order details were exposed in a data breach at a third-party service provider. The company said customers..."
+  },
+  {
+    "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+    "link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+    "date": "2026-12-14T23:13:16.000Z",
+    "source": "Coindesk",
+    "summary": "The states objected in federal court to the federal derivatives regulator's new framework for deciding whether event contracts are good for the public...."
+  },
+  {
+    "title": "Bitcoin Traders Keep Paying Up for Downside Protection Ahead of $9.8B Christmas Expiry",
+    "link": "https://cryptopotato.com/bitcoin-traders-keep-paying-up-for-downside-protection-ahead-of-9-8b-christmas-expiry/",
+    "date": "2026-12-14T22:44:20.000Z",
+    "source": "CryptoPotato",
+    "summary": "An unwind of the heavy put hedging could power a relief rally if no new shock hits, with Friday's weekly expiry as the first test...."
+  },
+  {
+    "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+    "date": "2026-12-14T22:32:08.000Z",
+    "source": "Dark Reading",
+    "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days...."
+  },
+  {
+    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+    "date": "2026-12-14T21:56:54.000Z",
+    "source": "Bleeping Computer",
+    "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]..."
+  },
+  {
+    "title": "This Token’s Near-Total Collapse Exposes the Risk of Relying on Exchange Listings: Analyst",
+    "link": "https://cryptopotato.com/this-tokens-near-total-collapse-exposes-the-risk-of-relying-on-exchange-listings-analyst/",
+    "date": "2026-12-14T21:09:15.000Z",
+    "source": "CryptoPotato",
+    "summary": "Acala users have until February 2027 to withdraw external assets, but ACA and KAR will remain on their respective blockchains...."
+  },
+  {
+    "title": "Official Windows Mailbird installer compromised to push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+    "date": "2026-12-14T20:59:49.000Z",
+    "source": "Bleeping Computer",
+    "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]..."
+  },
+  {
+    "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+    "date": "2026-12-14T20:49:59.000Z",
+    "source": "Dark Reading",
+    "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets...."
+  },
+  {
+    "title": "Polymarket Launches NEX, a Rebuilt Exchange That Places Orders About 200x Faster",
+    "link": "https://cryptopotato.com/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster/",
+    "date": "2026-12-14T19:44:59.000Z",
+    "source": "CryptoPotato",
+    "summary": "[PRESS RELEASE – New York, United States, December 14th, 2026] Built from scratch in about four months, the new exchange cuts order times from more than a second to milliseconds and handles 10x the tr..."
+  },
+  {
+    "title": "Can Cardano (ADA) Plunge to $0.10 by Christmas? 3 AIs Weigh In",
+    "link": "https://cryptopotato.com/can-cardano-ada-plunge-to-0-10-by-christmas-3-ais-weigh-in/",
+    "date": "2026-12-14T19:38:10.000Z",
+    "source": "CryptoPotato",
+    "summary": "Gemini predicted that rather than extending its decline, ADA could stage a Santa Claus rally and climb above $0.15...."
+  },
+  {
+    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+    "date": "2026-12-14T19:32:22.000Z",
+    "source": "Bleeping Computer",
+    "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...."
+  },
+  {
+    "title": "Bitcoin’s Post-Quantum Upgrade Faces Debate Over Signature Safety",
+    "link": "https://cryptopotato.com/bitcoins-post-quantum-upgrade-faces-debate-over-signature-safety/",
+    "date": "2026-12-14T18:34:38.000Z",
+    "source": "CryptoPotato",
+    "summary": "Belshe says under the proposed choices, users could face transaction costs up to 10 times more expensive just to avoid operational risks...."
   },
   {
     "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
@@ -32,21 +480,14 @@
     "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
     "date": "2026-12-14T17:01:55.000Z",
     "source": "The Hacker News",
-    "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authen..."
-  },
-  {
-    "title": "Houthis claim attack on Saudi Arabia’s Hormuz bypass. Here’s why Yanbu matters",
-    "link": "https://cryptoslate.com/houthis-claim-attack-on-saudi-arabias-hormuz-bypass-heres-why-yanbu-matters/",
-    "date": "2026-12-14T17:00:58.000Z",
-    "source": "CryptoSlate",
-    "summary": "An advisory recorded an unverified Houthi claim, and the early Monday oil market showed little sign of a race for near-term barrels.\nRead the full story on CryptoSlate\nUnderstand the crypto stories th..."
+    "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email au..."
   },
   {
     "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
     "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
     "date": "2026-12-14T16:52:05.000Z",
     "source": "The Hacker News",
-    "summary": "An international law enforcement operation has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of mil..."
+    "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and..."
   },
   {
     "title": "Tom Lee Calls the Timing ‘Optimal’ as BitMine Pushes ETH Holdings Past 6.1M",
@@ -91,13 +532,6 @@
     "summary": "Bitcoin remains under pressure after its rebound from the early-December crash stalled below the $50K resistance zone. With BTC now trading around $47K, a potential bearish pattern is forming on the 4..."
   },
   {
-    "title": "XRP fell 16.6% against the yen. Why would a new loan take 19.9% more tokens?",
-    "link": "https://cryptoslate.com/xrp-fell-16-6-against-the-yen-why-would-a-new-loan-take-19-9-more-tokens/",
-    "date": "2026-12-14T16:00:58.000Z",
-    "source": "CryptoSlate",
-    "summary": "At the Dec. 13 close, the modeled pledge for a ¥50 million business loan reached about 1.31 million XRP.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch ..."
-  },
-  {
     "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
     "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
     "date": "2026-12-14T15:37:39.000Z",
@@ -112,18 +546,18 @@
     "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far...."
   },
   {
+    "title": "Bitcoin, XRP and Ethereum Eye 2.8M Italian Crypto Investors as Bitwise Targets January Launch",
+    "link": "https://www.ccn.com/news/crypto/xrp-bitcoin-ethereum-reach-2-8-million-italian-crypto-bitwise-january/",
+    "date": "2026-12-14T15:27:16.000Z",
+    "source": "CNN.com - Crypto News",
+    "summary": "Bitwise plans to bring 10 crypto investment products to Italian retail investors on Jan. 11, 2027. Italy is home to an estimated 2.8 million crypto…..."
+  },
+  {
     "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
     "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
     "date": "2026-12-14T15:09:46.000Z",
     "source": "Coindesk",
     "summary": "Weak spot demand, a changing derivatives market and lingering quantum computing fears could slow bitcoin's recovery...."
-  },
-  {
-    "title": "U.S. Space, Energy And Patent Agencies Hit By New AI Hacking Wave, Data Shows",
-    "link": "https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/",
-    "date": "2026-12-14T15:08:05.000Z",
-    "source": "DataBreaches.net",
-    "summary": "Raphael Satter reports: A fresh wave of AI-powered hacks has hit the U.S. space agency NASA, the Department of Energy and the Patent Office, along with nearly 80 other federal, state and local governm..."
   },
   {
     "title": "Backup is now a security control: Building the 2027 MSP stack",
@@ -133,27 +567,6 @@
     "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrati..."
   },
   {
-    "title": "Nearly 6% of Kaspa’s circulating supply moved into a single recovery wallet after Ledger’s security warning",
-    "link": "https://cryptoslate.com/nearly-6-of-kaspas-circulating-supply-moved-into-a-single-recovery-wallet-after-ledgers-security-warning/",
-    "date": "2026-12-14T15:00:47.000Z",
-    "source": "CryptoSlate",
-    "summary": "Unlost claims custody after the Entity X transfer, while Ledger reviews reports of customer losses and the cause of the transfer remains unverified.\nRead the full story on CryptoSlate\nUnderstand the c..."
-  },
-  {
-    "title": "International Operation Dystopia hits moonservice, ransomware group Akira’s hosting provider",
-    "link": "https://databreaches.net/2026/12/14/international-operation-dystopia-hits-moonservice-ransomware-group-akiras-hosting-provider/",
-    "date": "2026-12-14T14:44:32.000Z",
-    "source": "DataBreaches.net",
-    "summary": "The following is a machine translation of a press release by the Dutch Politie: The Dutch Police, in close cooperation with Europol and investigative services from 12 countries, have dealt a significa..."
-  },
-  {
-    "title": "Avant breach exposes identity data on nearly 11 million people",
-    "link": "https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/",
-    "date": "2026-12-14T14:37:11.000Z",
-    "source": "DataBreaches.net",
-    "summary": "Anthony Kimery reports on another breach claimed by n0n: A data breach at U.S. financial technology company Avant has exposed the personal information of nearly 11 million people, including Social Sec..."
-  },
-  {
     "title": "Drake Loses Big Crypto Bet as Anthony Joshua Beats Tyson Fury: Details Inside",
     "link": "https://cryptopotato.com/drake-loses-big-crypto-bet-as-anthony-joshua-beats-tyson-fury-details-inside/",
     "date": "2026-12-14T14:33:03.000Z",
@@ -161,11 +574,11 @@
     "summary": "Backing \"The Gypsy King\" turned out to be the wrong call...."
   },
   {
-    "title": "Bitcoin is fighting to hold $47,000, and Oracle could make that battle harder tonight",
-    "link": "https://cryptoslate.com/bitcoin-is-fighting-to-hold-47000-and-oracle-could-make-that-battle-harder-tonight/",
-    "date": "2026-12-14T14:30:57.000Z",
-    "source": "CryptoSlate",
-    "summary": "Oracle reports after Monday’s close. Peer swap spreads and Nasdaq-100 futures could help show how far any repricing reaches.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matte..."
+    "title": "Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing?",
+    "link": "https://www.ccn.com/news/crypto/ethereums-2-1b-staking-exodus-is-another-crypto-crash-brewing/",
+    "date": "2026-12-14T14:27:17.000Z",
+    "source": "CNN.com - Crypto News",
+    "summary": "More than $2.1 billion worth of ETH is waiting to leave Ethereum staking, nearly four times the amount waiting to enter. Analyst Mykhailo Ihnatenko warned…..."
   },
   {
     "title": "MovitOn Enters into a US$10 Million Investment Commitment with GEM Digital",
@@ -189,18 +602,11 @@
     "summary": "Weak returns for recent listings could give well-funded buyers an edge as payment companies and crypto platforms compete for licenses, customers and technology...."
   },
   {
-    "title": "Bitcoin miners escaped much of Texas’s grid review, but their AI ambitions are still at risk",
-    "link": "https://cryptoslate.com/bitcoin-miners-escaped-much-of-texass-grid-review-but-their-ai-ambitions-are-still-at-risk/",
-    "date": "2026-12-14T13:45:31.000Z",
-    "source": "CryptoSlate",
-    "summary": "The smaller Texas sites are outside Batch Zero as ERCOT prepares to notify large projects about their eligibility.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what..."
-  },
-  {
-    "title": "SinCity Hosting breach update: Unsubstantiated claims and a disputed accusation",
-    "link": "https://databreaches.net/2026/12/14/sincity-hosting-breach-update-unsubstantiated-claims-and-a-disputed-accusation/",
-    "date": "2026-12-14T13:32:22.000Z",
-    "source": "DataBreaches.net",
-    "summary": "As DataBreaches previously reported, on December 6, the owner of SinCityHosting LLC announced that the firm had been hit by a cyberattack. Posting under the moniker “Don Corleone,” the owner wrote, in..."
+    "title": "Kremlin-Backed Laundering Network Moved $10B in Tether in Six Months",
+    "link": "https://www.ccn.com/news/crypto/kremlin-backed-a7-tether-10-billion/",
+    "date": "2026-12-14T13:32:16.000Z",
+    "source": "CNN.com - Crypto News",
+    "summary": "Kremlin-backed payments firm A7 received $10.4 billion in Tether’s USDT over six months in 2025. A7 supplied USDT to Russian businesses paying for imports after…..."
   },
   {
     "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
@@ -224,11 +630,11 @@
     "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]..."
   },
   {
-    "title": "OpenAI’s Codex chief shows xQc how to put up to 128 AI agents to work on his game",
-    "link": "https://cryptoslate.com/openais-codex-chief-shows-xqc-how-to-put-up-to-128-ai-agents-to-work-on-his-game/",
-    "date": "2026-12-14T12:30:22.000Z",
-    "source": "CryptoSlate",
-    "summary": "Watching xQc ‘rage prompt’ Claude and GPT-6.3 Astra on Twitch, I’ve come to the conclusion that making a video game is a spectator sport.\nRead the full story on CryptoSlate\nUnderstand the crypto stori..."
+    "title": "Ripple’s David Schwartz Tells Critics to ‘Accept Reality’ After Bitcoin Creator Claims",
+    "link": "https://www.ccn.com/news/crypto/ripples-david-schwartz-critics-accept-reality-bitcoin-creator/",
+    "date": "2026-12-14T12:32:16.000Z",
+    "source": "CNN.com - Crypto News",
+    "summary": "Ripple’s David Schwartz defended XRP’s original design after renewed speculation that he created Bitcoin. Schwartz acknowledged that Bitcoin’s simpler design gives it certain security advantages.…..."
   },
   {
     "title": "The bond market is trying to tell us something. Risk assets may not like it",
@@ -266,11 +672,11 @@
     "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should b..."
   },
   {
-    "title": "Bitcoin miners have never earned so little, and Christmas Day could make things worse",
-    "link": "https://cryptoslate.com/bitcoin-miners-have-never-earned-so-little-and-christmas-day-could-make-things-worse/",
-    "date": "2026-12-14T11:30:19.000Z",
-    "source": "CryptoSlate",
-    "summary": "An early estimate puts the next increase at 4.11%, short of the 7.73% needed to undo the Dec. 12 cut.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch nex..."
+    "title": "Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures",
+    "link": "https://www.ccn.com/news/crypto/binance-2019-7000-btc-hack-security-failures/",
+    "date": "2026-12-14T11:32:16.000Z",
+    "source": "CNN.com - Crypto News",
+    "summary": "A former Binance investigator told WuBlockchain that the exchange detected signs of intrusion on April 13, 2019. This was more than three weeks before hackers…..."
   },
   {
     "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
@@ -301,18 +707,11 @@
     "summary": "Your look at what's coming in the week starting Dec. 14...."
   },
   {
-    "title": "Cardano’s 520 million ADA spending plan faces a revolt as opposition outweighs support 24 to one",
-    "link": "https://cryptoslate.com/cardanos-520-million-ada-spending-plan-faces-a-revolt-as-opposition-outweighs-support-24-to-one/",
-    "date": "2026-12-14T10:10:41.000Z",
-    "source": "CryptoSlate",
-    "summary": "A shorter window would lift Cardano’s average withdrawal capacity as delegates weigh four requests totaling about 31 million ADA.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that ..."
-  },
-  {
-    "title": "Live updates: Bitcoin back on defense after snapping 9-week losing streak",
+    "title": "Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly",
     "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
     "date": "2026-12-14T10:09:04.000Z",
     "source": "Coindesk",
-    "summary": "Markets now see more than an 80% chance of a January Fed hike, while the Bank of England and European Central Bank are both expected to raise rates on Thursday...."
+    "summary": "The bond market continued to rally even as the Fed showed no sign of backing down from its hawkishness...."
   },
   {
     "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
@@ -348,20 +747,6 @@
     "date": "2026-12-14T09:14:58.000Z",
     "source": "Coindesk",
     "summary": "SpaceX and Anthropic went public this year and are behind two of the largest chip financing deals, while markets now see an over 80% chance of a January Fed interest-rate increase...."
-  },
-  {
-    "title": "Bitcoin faces a new Fed independence test as Trump renews pressure on Lisa Cook",
-    "link": "https://cryptoslate.com/bitcoin-faces-a-new-fed-independence-test-as-trump-renews-pressure-on-lisa-cook/",
-    "date": "2026-12-14T08:55:41.000Z",
-    "source": "CryptoSlate",
-    "summary": "Friday’s two-year and 10-year real yields give traders a baseline for judging whether the White House hearing changes the outlook for rates.\nRead the full story on CryptoSlate\nUnderstand the crypto st..."
-  },
-  {
-    "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-    "date": "2026-12-14T08:44:29.000Z",
-    "source": "Bleeping Computer",
-    "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]..."
   },
   {
     "title": "AI Could Destroy 90% of Vitalik’s Net Worth if Ethereum Breaks, but He’s Not Selling",
@@ -434,13 +819,6 @@
     "summary": "Optimism's ZK proofs for fast withdrawals were two days from going live when the Ethereum Foundation flagged the BN254 curve as insecure...."
   },
   {
-    "title": "SinCity Hosting LLC’s “Request for Official Company Documentation”",
-    "link": "https://databreaches.net/2026/12/13/sincity-hosting-llcs-request-for-offical-company-documentation/",
-    "date": "2026-12-13T21:40:31.000Z",
-    "source": "DataBreaches.net",
-    "summary": "This episode of “Chilling Effects” is brought to you by SinCity Hosting LLC’s “Executive Management,” Cornel-Ilarie Munteanu. As background: DataBreaches reported on a data security incident the firm ..."
-  },
-  {
     "title": "Tokenized Stocks Face New Test in 2027 as Analyst Flags Key Hurdles",
     "link": "https://cryptopotato.com/tokenized-stocks-face-new-test-in-2027-as-analyst-flags-key-hurdles/",
     "date": "2026-12-13T20:18:14.000Z",
@@ -460,383 +838,5 @@
     "date": "2026-12-13T18:25:19.000Z",
     "source": "CryptoPotato",
     "summary": "Goldman Sachs pulled its ETF after numerous delays...."
-  },
-  {
-    "title": "This autumn, AI agents began stealing money from lenders and banks — read Group-1B’s report",
-    "link": "https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/",
-    "date": "2026-12-13T18:07:23.000Z",
-    "source": "DataBreaches.net",
-    "summary": "On 19 October, a program drained a Hyderabad lender with 183 transfers in 87 minutes. One every 28 seconds. A year ago, analysts treated scenarios like this as predictions. This autumn, they made head..."
-  },
-  {
-    "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-    "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-    "date": "2026-12-13T17:56:09.000Z",
-    "source": "Coindesk",
-    "summary": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments...."
-  },
-  {
-    "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-    "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-    "date": "2026-12-13T17:32:11.000Z",
-    "source": "Coindesk",
-    "summary": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchain..."
-  },
-  {
-    "title": "Bitcoin Whale Moves $28M in BTC for the First Time in 15 Years",
-    "link": "https://cryptopotato.com/bitcoin-whale-moves-28m-in-btc-for-the-first-time-in-15-years/",
-    "date": "2026-12-13T17:06:53.000Z",
-    "source": "CryptoPotato",
-    "summary": "The whale's own address had shown its public key on-chain since its first outgoing transfers in 2011...."
-  },
-  {
-    "title": "Bitcoin ETFs Finally Break Painful Streak, but Ethereum Funds Keep Bleeding",
-    "link": "https://cryptopotato.com/bitcoin-etfs-finally-break-painful-streak-but-ethereum-funds-keep-bleeding/",
-    "date": "2026-12-13T16:38:45.000Z",
-    "source": "CryptoPotato",
-    "summary": "There was another warning sign for the BTC ETFs as well at the end of the business week...."
-  },
-  {
-    "title": "Ethereum Price Analysis: ETH Bounce Hits Critical Wall – Is a Liquidation Sweep Below $1.4K Next?",
-    "link": "https://cryptopotato.com/ethereum-price-analysis-eth-bounces-hits-critical-wall-is-a-liquidation-sweep-below-1-4k-next/",
-    "date": "2026-12-13T16:07:14.000Z",
-    "source": "CryptoPotato",
-    "summary": "Ethereum has entered a gradual recovery phase following its aggressive decline toward the $1.24K region. However, the price remains below a significant supply zone, while the formation of an ascending..."
-  },
-  {
-    "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-    "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-    "date": "2026-12-13T15:31:17.000Z",
-    "source": "Coindesk",
-    "summary": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without forcing collectors to dest..."
-  },
-  {
-    "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-    "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-    "date": "2026-12-13T15:29:42.000Z",
-    "source": "Coindesk",
-    "summary": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade...."
-  },
-  {
-    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-    "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-    "date": "2026-12-13T15:26:13.000Z",
-    "source": "Bleeping Computer",
-    "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]..."
-  },
-  {
-    "title": "Nvidia Just Erased Nearly $3 Trillion Despite Explosive Growth: What Is Going On?",
-    "link": "https://cryptopotato.com/nvidia-just-erased-nearly-3-trillion-despite-explosive-growth-what-is-going-on/",
-    "date": "2026-12-13T14:55:42.000Z",
-    "source": "CryptoPotato",
-    "summary": "NVDA's price has slumped by almost 50% from its October record, even as the company continues to report triple-digit revenue growth...."
-  },
-  {
-    "title": "Bitcoin Whales Shed Nearly $2B as Analysts Split on Whether the Bottom Is In",
-    "link": "https://cryptopotato.com/bitcoin-whales-shed-nearly-2b-as-analysts-split-on-whether-the-bottom-is-in/",
-    "date": "2026-12-13T13:20:35.000Z",
-    "source": "CryptoPotato",
-    "summary": "One analyst warned that whales have \"sold or redisributed\" about 40,000 BTC within a week, another said the bottomed might be near (or here)...."
-  },
-  {
-    "title": "Ethereum’s Exit Queue Is 3.6 Times Its Entry Queue as 1.47M ETH Waits to Leave",
-    "link": "https://cryptopotato.com/ethereums-exit-queue-is-3-6-times-its-entry-queue-as-1-47m-eth-waits-to-leave/",
-    "date": "2026-12-13T11:42:29.000Z",
-    "source": "CryptoPotato",
-    "summary": "The exit queue went from nearly empty to about 1.5 million ETH in less than two weeks...."
-  },
-  {
-    "title": "Pi Network’s PI Continues to Defy Market Sluggishness, BTC Taps $48K: Weekend Watch",
-    "link": "https://cryptopotato.com/pi-networks-pi-continues-to-defy-market-sluggishness-btc-taps-48k-weekend-watch/",
-    "date": "2026-12-13T09:58:54.000Z",
-    "source": "CryptoPotato",
-    "summary": "LIT, JUP, and QNT have also posted impressive gains over the past 24 hours...."
-  },
-  {
-    "title": "Bitcoin Mining Difficulty Falls 7.18%, but Miner Pay Is Still Near Record Lows",
-    "link": "https://cryptopotato.com/bitcoin-mining-difficulty-falls-7-18-but-miner-pay-is-still-near-record-lows/",
-    "date": "2026-12-13T08:37:05.000Z",
-    "source": "CryptoPotato",
-    "summary": "The latest decline was steeper than the previous increase, but the hash price is still near record lows...."
-  },
-  {
-    "title": "‘Short-Only’ Whale Adds to $52.9M Bitcoin Short: Is BTC’s Price in Trouble Again?",
-    "link": "https://cryptopotato.com/short-only-whale-adds-to-52-9m-bitcoin-short-is-btcs-price-in-trouble-again/",
-    "date": "2026-12-13T08:09:41.000Z",
-    "source": "CryptoPotato",
-    "summary": "The catch in the massive short is that the position now sits less than 20% below its liquidation price...."
-  },
-  {
-    "title": "AI News Is Getting More Bearish, But the Numbers Tell a Different Story",
-    "link": "https://cryptopotato.com/ai-news-is-getting-more-bearish-but-the-numbers-tell-a-different-story/",
-    "date": "2026-12-13T06:59:36.000Z",
-    "source": "CryptoPotato",
-    "summary": "Something appears to have changed in the way markets are talking about AI, the Kobeissi Letter said...."
-  },
-  {
-    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-    "date": "2026-12-13T06:14:43.000Z",
-    "source": "The Hacker News",
-    "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted sp..."
-  },
-  {
-    "title": "EVE Online data breach exposes players’ real-world identities",
-    "link": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/",
-    "date": "2026-12-13T02:27:54.000Z",
-    "source": "DataBreaches.net",
-    "summary": "Lawrence Abrams reports: Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to the..."
-  },
-  {
-    "title": "Coinbase, PayPal, and Ripple Among 83 Crypto Organizations Pledging Post-Quantum Roadmaps",
-    "link": "https://cryptopotato.com/coinbase-paypal-and-ripple-among-83-crypto-organizations-pledging-post-quantum-roadmaps/",
-    "date": "2026-12-12T22:42:35.000Z",
-    "source": "CryptoPotato",
-    "summary": "The letter lands a week after the NSA, CISA and the White House cyber office said US AI companies had disclosed discoveries affecting some cryptography in use, while judging that they pose no immediat..."
-  },
-  {
-    "title": "House Intel Republican Says Jensen Huang Should Not Be Nvidia CEO After Classified Hearing",
-    "link": "https://cryptopotato.com/house-intel-republican-says-jensen-huang-should-not-be-nvidia-ceo-after-classified-hearing/",
-    "date": "2026-12-12T20:06:53.000Z",
-    "source": "CryptoPotato",
-    "summary": "A day before the hearing, Nvidia's 10-Q warned of possibly material fines over Taiwan deliveries of controlled products to one customer...."
-  },
-  {
-    "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-    "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-    "date": "2026-12-12T18:55:27.000Z",
-    "source": "Coindesk",
-    "summary": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service...."
-  },
-  {
-    "title": "Bitcoin Quantum Debate Splits Over Urgency, Signatures, and Old BTC",
-    "link": "https://cryptopotato.com/bitcoin-quantum-debate-splits-over-urgency-signatures-and-old-btc/",
-    "date": "2026-12-12T18:01:55.000Z",
-    "source": "CryptoPotato",
-    "summary": "One proposal called Hourglass would neither freeze early coins nor let them all move at once. It allows just one per block...."
-  },
-  {
-    "title": "EVE Online data breach exposes players' real-world identities",
-    "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-    "date": "2026-12-12T17:50:56.000Z",
-    "source": "Bleeping Computer",
-    "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities...."
-  },
-  {
-    "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-    "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-    "date": "2026-12-12T17:43:48.000Z",
-    "source": "Coindesk",
-    "summary": "Galaxy Digital's Alex Thorn highlighted the event, which occurred amid growing concerns over cryptographic security threats...."
-  },
-  {
-    "title": "Altseason Signal Hits 2-Year High, but Bitcoin Still Outperforms Most Majors",
-    "link": "https://cryptopotato.com/altseason-signal-hits-2-year-high-but-bitcoin-still-outperforms-most-majors/",
-    "date": "2026-12-12T17:29:47.000Z",
-    "source": "CryptoPotato",
-    "summary": "Why are two popular analysts staying away from alts even as a popular signal has flashed?..."
-  },
-  {
-    "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-    "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-    "date": "2026-12-12T17:16:39.000Z",
-    "source": "Coindesk",
-    "summary": "The attacker netted $5.19 million while Hylo collected $2.68 million in fees, leaving depositors facing a multimillion-dollar shortfall...."
-  },
-  {
-    "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-    "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
-    "date": "2026-12-12T16:55:48.000Z",
-    "source": "Coindesk",
-    "summary": "Bamboo owned the assets it bought for users, leaving them as unsecured creditors after a service provider went bust...."
-  },
-  {
-    "title": "Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",
-    "link": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/",
-    "date": "2026-12-12T15:49:06.000Z",
-    "source": "DataBreaches.net",
-    "summary": "Jack Altura, Tyler Bridegan, CIPP , CIPM, and Scott Hyman of Womble Bond Dickinson write: This is the fourth article in a series discussing how repeated compromises of personal information and dark-we..."
-  },
-  {
-    "title": "XRP Is Stuck in Consolidation but One Analyst Sees a Wick to $0.55",
-    "link": "https://cryptopotato.com/xrp-is-stuck-in-consolidation-but-one-analyst-sees-a-wick-to-0-55/",
-    "date": "2026-12-12T15:48:13.000Z",
-    "source": "CryptoPotato",
-    "summary": "EGRAG CRYPTO warned that if BTC closes below $40,000, XRP could follow suit with another massive leg down. His long-term target, though, remains in the double digits...."
-  },
-  {
-    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-    "date": "2026-12-12T15:16:54.000Z",
-    "source": "Bleeping Computer",
-    "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distraction..."
-  },
-  {
-    "title": "Bitcoin Price Analysis: BTC Holds Key Trendline Support as Consolidation Drags On",
-    "link": "https://cryptopotato.com/bitcoin-price-analysis-btc-holds-key-trendline-support-as-consolidation-drags-on/",
-    "date": "2026-12-12T15:16:27.000Z",
-    "source": "CryptoPotato",
-    "summary": "Bitcoin’s recovery has lost momentum following a rejection from the $50K supply region, with the price currently consolidating around $48K. While buyers have managed to establish a higher low, the mar..."
-  },
-  {
-    "title": "Principal Financial Group’s Attack-Related Outage Has Blocked Customer Access for Nine Days",
-    "link": "https://databreaches.net/2026/12/12/principal-financial-groups-attack-related-outage-has-blocked-customer-access-for-nine-days/",
-    "date": "2026-12-12T15:07:27.000Z",
-    "source": "DataBreaches.net",
-    "summary": "Jasmine Li, Gina Heeb, and Miriam Gottfried report: A system outage at one of the nation’s largest 401(k) providers entered its ninth day Friday, leaving customers locked out of accounts and adding to..."
-  },
-  {
-    "title": "A 'Darwinian market' is coming, and Fed is the reason",
-    "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-    "date": "2026-12-12T15:00:00.000Z",
-    "source": "Coindesk",
-    "summary": "The next cycle will favor blockchains that prove actual real-world utility and bring in real revenue in a market where capital finally has to earn its keep, writes CoinDesk’s Omkar Godbole...."
-  },
-  {
-    "title": "US Economy Is Growing at a Historic Pace, But There’s a Catch",
-    "link": "https://cryptopotato.com/us-economy-is-growing-at-a-historic-pace-but-theres-a-catch/",
-    "date": "2026-12-12T14:48:55.000Z",
-    "source": "CryptoPotato",
-    "summary": "The numbers of the US economy look spectcular on the surface, but they come with some important caveats...."
-  },
-  {
-    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-    "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-    "date": "2026-12-12T14:10:19.000Z",
-    "source": "Bleeping Computer",
-    "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services appl..."
-  },
-  {
-    "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-    "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-    "date": "2026-12-12T13:38:00.000Z",
-    "source": "Coindesk",
-    "summary": "Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday...."
-  },
-  {
-    "title": "Pi Network Launches Major AI Feature: Here’s How Pioneers Could Earn PI",
-    "link": "https://cryptopotato.com/pi-network-launches-major-ai-feature-heres-how-pioneers-could-earn-pi/",
-    "date": "2026-12-12T12:58:30.000Z",
-    "source": "CryptoPotato",
-    "summary": "Here's what changed for Pioneers and how they can benefit...."
-  },
-  {
-    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-    "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-    "date": "2026-12-12T11:48:35.000Z",
-    "source": "The Hacker News",
-    "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bi..."
-  },
-  {
-    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-    "date": "2026-12-12T10:53:27.000Z",
-    "source": "The Hacker News",
-    "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the c..."
-  },
-  {
-    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-    "date": "2026-12-12T10:10:06.000Z",
-    "source": "The Hacker News",
-    "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Fr..."
-  },
-  {
-    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-    "date": "2026-12-12T09:44:28.000Z",
-    "source": "The Hacker News",
-    "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected..."
-  },
-  {
-    "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-    "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-    "date": "2026-12-11T21:13:30.000Z",
-    "source": "Dark Reading",
-    "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members...."
-  },
-  {
-    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-    "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-    "date": "2026-12-11T20:16:48.000Z",
-    "source": "Bleeping Computer",
-    "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]..."
-  },
-  {
-    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-    "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-    "date": "2026-12-11T19:28:28.000Z",
-    "source": "Bleeping Computer",
-    "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other dev..."
-  },
-  {
-    "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-    "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-    "date": "2026-12-11T18:26:41.000Z",
-    "source": "Dark Reading",
-    "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat...."
-  },
-  {
-    "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
-    "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-    "date": "2026-12-11T18:24:17.000Z",
-    "source": "Dark Reading",
-    "summary": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say...."
-  },
-  {
-    "title": "Czech government shuts down IT systems to contain cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-    "date": "2026-12-11T18:20:25.000Z",
-    "source": "Bleeping Computer",
-    "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]..."
-  },
-  {
-    "title": "Unpatched critical orjson Python library flaws allow code execution",
-    "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-    "date": "2026-12-11T17:48:35.000Z",
-    "source": "Bleeping Computer",
-    "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information,..."
-  },
-  {
-    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-    "date": "2026-12-11T16:41:37.000Z",
-    "source": "The Hacker News",
-    "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc comman..."
-  },
-  {
-    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-    "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-    "date": "2026-12-11T13:37:18.000Z",
-    "source": "The Hacker News",
-    "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targetin..."
-  },
-  {
-    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-    "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-    "date": "2026-12-11T13:07:34.000Z",
-    "source": "Krebs On Security",
-    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its f..."
-  },
-  {
-    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-    "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-    "date": "2026-12-11T12:40:00.000Z",
-    "source": "The Hacker News",
-    "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut an AI agent testing the retail site challenged whet..."
-  },
-  {
-    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-    "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-    "date": "2026-12-11T12:00:03.000Z",
-    "source": "The Hacker News",
-    "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more ..."
-  },
-  {
-    "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-    "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss_tag_security&utm_campaign=rss_partner_inbound",
-    "date": "2026-12-11T11:52:08.000Z",
-    "source": "Cointelegraph - Security",
-    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds...."
   }
 ]
