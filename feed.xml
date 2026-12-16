@@ -9,12 +9,454 @@
             <link>https://secbrianyau.github.io/SecurityFeeds/</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 15:23:59 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 08:28:29 GMT</lastBuildDate>
         <atom:link href="https://secbrianyau.github.io/SecurityFeeds/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 15 Dec 2026 15:23:59 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 08:28:29 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>180</ttl>
         <comment>News aggregated from: Cointelegraph - Security, Threatpost, Bleeping Computer, Dark Reading, Blockthreat, CryptoPotato, CryptoSlate, Krebs On Security, The Hacker News, Coindesk, GroupIB Blog, Data Breach Today, CNN.com - Crypto News, DataBreaches.net</comment>
+        <item>
+            <title><![CDATA[Operation Fake Badge: From GitHub-Hosted Lures to Remote Access Infrastructure]]></title>
+            <description><![CDATA[Group-IB analyzes a multi-country campaign using GitHub-hosted document lures to distribute preconfigured SimpleHelp clients through rotating infrastructure....]]></description>
+            <link>https://www.group-ib.com/blog/operation-fake-badge/</link>
+            <guid isPermaLink="false">https://www.group-ib.com/blog/operation-fake-badge/</guid>
+            <category><![CDATA[GroupIB Blog]]></category>
+            <dc:creator><![CDATA[GroupIB Blog]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 07:58:20 GMT</pubDate>
+            <dc:source>GroupIB Blog</dc:source>
+            <dc:date>2026-12-16</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Insurance giant MetLife discloses breach of groups benefits portals]]></title>
+            <description><![CDATA[MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]...]]></description>
+            <link>https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</link>
+            <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</guid>
+            <category><![CDATA[Bleeping Computer]]></category>
+            <dc:creator><![CDATA[Bleeping Computer]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 07:19:18 GMT</pubDate>
+            <dc:source>Bleeping Computer</dc:source>
+            <dc:date>2026-12-16</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Bitcoin Could Fall to $30K in Deep Bear Case, Analyst Warns]]></title>
+            <description><![CDATA[Spot BTC ETF holders are 42% underwater, and public Bitcoin miners are down 27% per BTC mined at current market prices....]]></description>
+            <link>https://cryptopotato.com/bitcoin-could-fall-to-30k-in-deep-bear-case-analyst-warns/</link>
+            <guid isPermaLink="false">https://cryptopotato.com/bitcoin-could-fall-to-30k-in-deep-bear-case-analyst-warns/</guid>
+            <category><![CDATA[CryptoPotato]]></category>
+            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 07:10:29 GMT</pubDate>
+            <dc:source>CryptoPotato</dc:source>
+            <dc:date>2026-12-16</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login]]></title>
+            <description><![CDATA[A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.
+
+Oracle fixed the flaw ye...]]></description>
+            <link>https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html</link>
+            <guid isPermaLink="false">https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html</guid>
+            <category><![CDATA[The Hacker News]]></category>
+            <dc:creator><![CDATA[The Hacker News]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 06:26:32 GMT</pubDate>
+            <dc:source>The Hacker News</dc:source>
+            <dc:date>2026-12-16</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks]]></title>
+            <description><![CDATA[The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (...]]></description>
+            <link>https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html</link>
+            <guid isPermaLink="false">https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html</guid>
+            <category><![CDATA[The Hacker News]]></category>
+            <dc:creator><![CDATA[The Hacker News]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 05:46:48 GMT</pubDate>
+            <dc:source>The Hacker News</dc:source>
+            <dc:date>2026-12-16</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[From 80% Drawdown to Potential $10: Analyst Maps XRP’s Multi-Year Roadmap]]></title>
+            <description><![CDATA[ChartNerd sees a 2027 rebound above 100%, followed by a possible retreat into another accumulation phase ahead of a later XRP cycle high....]]></description>
+            <link>https://cryptopotato.com/from-80-drawdown-to-potential-10-analyst-maps-xrps-multi-year-roadmap/</link>
+            <guid isPermaLink="false">https://cryptopotato.com/from-80-drawdown-to-potential-10-analyst-maps-xrps-multi-year-roadmap/</guid>
+            <category><![CDATA[CryptoPotato]]></category>
+            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 05:14:38 GMT</pubDate>
+            <dc:source>CryptoPotato</dc:source>
+            <dc:date>2026-12-16</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Tether has frozen $7.2 billion in USDT but how much has reached victims?]]></title>
+            <description><![CDATA[Akira seizure records and a separate Maine fraud case show how far authorities got from taking custody of USDT to arranging a return.
+Read the full story on CryptoSlate
+Understand the crypto stories t...]]></description>
+            <link>https://cryptoslate.com/tether-has-frozen-7-2-billion-in-usdt-but-how-much-has-reached-victims/</link>
+            <guid isPermaLink="false">https://cryptoslate.com/tether-has-frozen-7-2-billion-in-usdt-but-how-much-has-reached-victims/</guid>
+            <category><![CDATA[CryptoSlate]]></category>
+            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 03:30:51 GMT</pubDate>
+            <dc:source>CryptoSlate</dc:source>
+            <dc:date>2026-12-16</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks]]></title>
+            <description><![CDATA[Michael Saylor's firm lowered the bitcoin price needed to match its net debt and preferred obligations by 36% since May, unwinding an earlier preferred-stock sale through common share issuance....]]></description>
+            <link>https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks</link>
+            <guid isPermaLink="false">https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks</guid>
+            <category><![CDATA[Coindesk]]></category>
+            <dc:creator><![CDATA[Coindesk]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 03:20:01 GMT</pubDate>
+            <dc:source>Coindesk</dc:source>
+            <dc:date>2026-12-16</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[AI Attack Tools are Making Margin Calls on Tech Debt]]></title>
+            <description><![CDATA[The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Secur...]]></description>
+            <link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
+            <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</guid>
+            <category><![CDATA[Krebs On Security]]></category>
+            <dc:creator><![CDATA[Krebs On Security]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 03:00:29 GMT</pubDate>
+            <dc:source>Krebs On Security</dc:source>
+            <dc:date>2026-12-16</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Kraken warns liquidation alerts for its new Bitcoin loans may come too late]]></title>
+            <description><![CDATA[A Kraken loan at its borrowing cap can become eligible for liquidation after a 3.45% price drop, while Coinbase’s backup portal requires advance setup.
+Read the full story on CryptoSlate
+Understand th...]]></description>
+            <link>https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/</link>
+            <guid isPermaLink="false">https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/</guid>
+            <category><![CDATA[CryptoSlate]]></category>
+            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 01:50:10 GMT</pubDate>
+            <dc:source>CryptoSlate</dc:source>
+            <dc:date>2026-12-16</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Circle plans quantum-proof wallet registry with no guarantee of USDC recovery]]></title>
+            <description><![CDATA[A wallet holder could register a new key in advance, but Circle’s terms leave it free to decide whether to act on the record.
+Read the full story on CryptoSlate
+Understand the crypto stories that matt...]]></description>
+            <link>https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/</link>
+            <guid isPermaLink="false">https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/</guid>
+            <category><![CDATA[CryptoSlate]]></category>
+            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 00:40:33 GMT</pubDate>
+            <dc:source>CryptoSlate</dc:source>
+            <dc:date>2026-12-16</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Nearly 20 million XRP left Franklin Templeton’s ETF holdings and their destination remains unclear]]></title>
+            <description><![CDATA[Its fund page dated Dec. 14 lists 303.31 million XRP and 27.95 million shares, matching CryptoKeyhole’s Dec. 11 reading.
+Read the full story on CryptoSlate
+Understand the crypto stories that matter an...]]></description>
+            <link>https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/</link>
+            <guid isPermaLink="false">https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/</guid>
+            <category><![CDATA[CryptoSlate]]></category>
+            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 23:30:28 GMT</pubDate>
+            <dc:source>CryptoSlate</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Study Finds 410K Compromised Private Keys Controlling $6.5M in Crypto]]></title>
+            <description><![CDATA[Researchers found 659,000 ADA and 10,400 SOL in wallets sitting one shared nonce away from having their private keys recovered....]]></description>
+            <link>https://cryptopotato.com/study-finds-410k-compromised-private-keys-controlling-6-5m-in-crypto/</link>
+            <guid isPermaLink="false">https://cryptopotato.com/study-finds-410k-compromised-private-keys-controlling-6-5m-in-crypto/</guid>
+            <category><![CDATA[CryptoPotato]]></category>
+            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 22:29:34 GMT</pubDate>
+            <dc:source>CryptoPotato</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem]]></title>
+            <description><![CDATA[The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research....]]></description>
+            <link>https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem</link>
+            <guid isPermaLink="false">https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem</guid>
+            <category><![CDATA[Dark Reading]]></category>
+            <dc:creator><![CDATA[Dark Reading]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 22:27:20 GMT</pubDate>
+            <dc:source>Dark Reading</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Zcash schedules opt-in quantum-resistant payments for its next upgrade]]></title>
+            <description><![CDATA[The upgrade, expected Dec. 17, adds a new transparent address type that holders can move their coins to for quantum-resistant signatures.
+Read the full story on CryptoSlate
+Understand the crypto stori...]]></description>
+            <link>https://cryptoslate.com/zcash-activates-quantum-protection-but-roughly-12-million-zec-may-need-to-move/</link>
+            <guid isPermaLink="false">https://cryptoslate.com/zcash-activates-quantum-protection-but-roughly-12-million-zec-may-need-to-move/</guid>
+            <category><![CDATA[CryptoSlate]]></category>
+            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 22:10:58 GMT</pubDate>
+            <dc:source>CryptoSlate</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain]]></title>
+            <description><![CDATA[Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations....]]></description>
+            <link>https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain</link>
+            <guid isPermaLink="false">https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain</guid>
+            <category><![CDATA[Dark Reading]]></category>
+            <dc:creator><![CDATA[Dark Reading]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 22:06:45 GMT</pubDate>
+            <dc:source>Dark Reading</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action]]></title>
+            <description><![CDATA[Experts at a roundtable on 24/7 derivatives trading suggested only a limited range of products is likely ready to join the digital assets sector in nonstop activity....]]></description>
+            <link>https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action</link>
+            <guid isPermaLink="false">https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action</guid>
+            <category><![CDATA[Coindesk]]></category>
+            <dc:creator><![CDATA[Coindesk]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 21:19:08 GMT</pubDate>
+            <dc:source>Coindesk</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Top Ethereum Price Predictions as ETH Loses $1,400]]></title>
+            <description><![CDATA["If buyers continue defending $1,300, a relief rally toward $1,800 could be next," one analyst speculated....]]></description>
+            <link>https://cryptopotato.com/top-ethereum-price-predictions-as-eth-loses-1400/</link>
+            <guid isPermaLink="false">https://cryptopotato.com/top-ethereum-price-predictions-as-eth-loses-1400/</guid>
+            <category><![CDATA[CryptoPotato]]></category>
+            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 21:08:23 GMT</pubDate>
+            <dc:source>CryptoPotato</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA['SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365]]></title>
+            <description><![CDATA[Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more....]]></description>
+            <link>https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365</link>
+            <guid isPermaLink="false">https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365</guid>
+            <category><![CDATA[Dark Reading]]></category>
+            <dc:creator><![CDATA[Dark Reading]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 21:06:58 GMT</pubDate>
+            <dc:source>Dark Reading</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Hackers breach Redsys payment gateway, 500,000 credit cards exposed]]></title>
+            <description><![CDATA[Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]...]]></description>
+            <link>https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/</link>
+            <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/</guid>
+            <category><![CDATA[Bleeping Computer]]></category>
+            <dc:creator><![CDATA[Bleeping Computer]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 20:53:52 GMT</pubDate>
+            <dc:source>Bleeping Computer</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Claude agents started enforcing approval rules that humans never intended]]></title>
+            <description><![CDATA[The team added five requirements for simple commands and brought in 11 more agents to process the paperwork.
+Read the full story on CryptoSlate
+Understand the crypto stories that matter and what to wa...]]></description>
+            <link>https://cryptoslate.com/claude-agents-started-enforcing-approval-rules-that-humans-never-intended/</link>
+            <guid isPermaLink="false">https://cryptoslate.com/claude-agents-started-enforcing-approval-rules-that-humans-never-intended/</guid>
+            <category><![CDATA[CryptoSlate]]></category>
+            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 20:50:11 GMT</pubDate>
+            <dc:source>CryptoSlate</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[AI-powered attack hijacked DEUTZ SerDia updates to push infostealer]]></title>
+            <description><![CDATA[Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing...]]></description>
+            <link>https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</link>
+            <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</guid>
+            <category><![CDATA[Bleeping Computer]]></category>
+            <dc:creator><![CDATA[Bleeping Computer]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 20:00:03 GMT</pubDate>
+            <dc:source>Bleeping Computer</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[CertiK Counts Record $9.6B in 2026 Crypto Hack Losses, Two-Thirds From Binance Theft]]></title>
+            <description><![CDATA[Strip out Binance and the second half of 2026 still lost $1.80 billion across 442 incidents, more than the $1.42 billion lost in the whole first half....]]></description>
+            <link>https://cryptopotato.com/certik-counts-record-9-6b-in-2026-crypto-hack-losses-two-thirds-from-binance-theft/</link>
+            <guid isPermaLink="false">https://cryptopotato.com/certik-counts-record-9-6b-in-2026-crypto-hack-losses-two-thirds-from-binance-theft/</guid>
+            <category><![CDATA[CryptoPotato]]></category>
+            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 19:50:22 GMT</pubDate>
+            <dc:source>CryptoPotato</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Ethereum faces a potential $2 billion supply overhang as staking withdrawals surge nearly 40-fold]]></title>
+            <description><![CDATA[More than four times as much ETH is waiting to leave staking as to enter, and the withdrawal sweep adds nearly six days after the exit wait.
+Read the full story on CryptoSlate
+Understand the crypto st...]]></description>
+            <link>https://cryptoslate.com/ethereum-faces-a-potential-2-billion-supply-overhang-as-staking-withdrawals-surge-nearly-40-fold/</link>
+            <guid isPermaLink="false">https://cryptoslate.com/ethereum-faces-a-potential-2-billion-supply-overhang-as-staking-withdrawals-surge-nearly-40-fold/</guid>
+            <category><![CDATA[CryptoSlate]]></category>
+            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 19:40:16 GMT</pubDate>
+            <dc:source>CryptoSlate</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[GPT 6.3 Astra just proved to me that humans are still relevant]]></title>
+            <description><![CDATA[I asked AI to build the same website 20 times. I ended up drawing a circle around the air vents on a dial-up modem.
+Read the full story on CryptoSlate
+Understand the crypto stories that matter and wha...]]></description>
+            <link>https://cryptoslate.com/gpt-6-3-astra-just-proved-to-me-that-humans-are-still-relevant/</link>
+            <guid isPermaLink="false">https://cryptoslate.com/gpt-6-3-astra-just-proved-to-me-that-humans-are-still-relevant/</guid>
+            <category><![CDATA[CryptoSlate]]></category>
+            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 19:05:47 GMT</pubDate>
+            <dc:source>CryptoSlate</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Tether CEO Paolo Ardoino Hits Back at FT Over Russian USDT Report]]></title>
+            <description><![CDATA[Tether says its wallet-freezing work has supported more than 3,250 investigations, as Ardoino challenges the FT's account of USDT activity....]]></description>
+            <link>https://cryptopotato.com/tether-ceo-paolo-ardoino-hits-back-at-ft-over-russian-usdt-report/</link>
+            <guid isPermaLink="false">https://cryptopotato.com/tether-ceo-paolo-ardoino-hits-back-at-ft-over-russian-usdt-report/</guid>
+            <category><![CDATA[CryptoPotato]]></category>
+            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 18:35:25 GMT</pubDate>
+            <dc:source>CryptoPotato</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[A $38,000 Bitcoin price could leave Strive’s common shareholders without residual asset backing]]></title>
+            <description><![CDATA[SATA closed at $67.94 on Dec. 14, about 32% below the minimum Strive can charge for new shares.
+Read the full story on CryptoSlate
+Understand the crypto stories that matter and what to watch next. Get...]]></description>
+            <link>https://cryptoslate.com/a-38000-bitcoin-price-could-leave-strives-common-shareholders-without-residual-asset-backing/</link>
+            <guid isPermaLink="false">https://cryptoslate.com/a-38000-bitcoin-price-could-leave-strives-common-shareholders-without-residual-asset-backing/</guid>
+            <category><![CDATA[CryptoSlate]]></category>
+            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 18:20:54 GMT</pubDate>
+            <dc:source>CryptoSlate</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Praxis EMR Listed by Three Threat Groups]]></title>
+            <description><![CDATA[Good catch by Steve Alder over on HIPAA Journal: Three threat actors (two ransomware groups and one data theft and extortion group) have added Praxis EMR to their data leak sites. The Insomnia ransomw...]]></description>
+            <link>https://databreaches.net/2026/12/15/praxis-emr-listed-by-three-threat-groups/</link>
+            <guid isPermaLink="false">https://databreaches.net/2026/12/15/praxis-emr-listed-by-three-threat-groups/</guid>
+            <category><![CDATA[DataBreaches.net]]></category>
+            <dc:creator><![CDATA[DataBreaches.net]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 17:56:53 GMT</pubDate>
+            <dc:source>DataBreaches.net</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Self-Spreading NemesIIS Worm Targeting Vulnerable Servers]]></title>
+            <description><![CDATA[AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation....]]></description>
+            <link>https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers</link>
+            <guid isPermaLink="false">https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers</guid>
+            <category><![CDATA[Dark Reading]]></category>
+            <dc:creator><![CDATA[Dark Reading]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 17:46:26 GMT</pubDate>
+            <dc:source>Dark Reading</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization]]></title>
+            <description><![CDATA[The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs....]]></description>
+            <link>https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization</link>
+            <guid isPermaLink="false">https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization</guid>
+            <category><![CDATA[Coindesk]]></category>
+            <dc:creator><![CDATA[Coindesk]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 17:43:48 GMT</pubDate>
+            <dc:source>Coindesk</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty]]></title>
+            <description><![CDATA[In a hearing, Elizabeth Warren questioned the OCC chief over his agency's decision to give a banking charter to the president's crypto business....]]></description>
+            <link>https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty</link>
+            <guid isPermaLink="false">https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty</guid>
+            <category><![CDATA[Coindesk]]></category>
+            <dc:creator><![CDATA[Coindesk]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 17:35:46 GMT</pubDate>
+            <dc:source>Coindesk</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Bitcoin (BTC) Is Finally Forming a Bottom: This Analyst Explains Why]]></title>
+            <description><![CDATA["There’s always a light at the end of the tunnel," one analyst said....]]></description>
+            <link>https://cryptopotato.com/bitcoin-btc-is-finally-forming-a-bottom-this-analyst-explains-why/</link>
+            <guid isPermaLink="false">https://cryptopotato.com/bitcoin-btc-is-finally-forming-a-bottom-this-analyst-explains-why/</guid>
+            <category><![CDATA[CryptoPotato]]></category>
+            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 17:10:24 GMT</pubDate>
+            <dc:source>CryptoPotato</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product]]></title>
+            <description><![CDATA[The disclosure comes as Gemini shares touched a record low of $1.08, down nearly 98% from their September 2025 peak....]]></description>
+            <link>https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product</link>
+            <guid isPermaLink="false">https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product</guid>
+            <category><![CDATA[Coindesk]]></category>
+            <dc:creator><![CDATA[Coindesk]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 17:03:53 GMT</pubDate>
+            <dc:source>Coindesk</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[US banks are pushing for stricter crypto leverage limits and even 4x may be too high]]></title>
+            <description><![CDATA[The banking group also disputes a CFTC interpretation that could subject some fully paid Bitcoin trades to futures-style rules.
+Read the full story on CryptoSlate
+Understand the crypto stories that ma...]]></description>
+            <link>https://cryptoslate.com/us-banks-are-pushing-for-stricter-crypto-leverage-limits-and-even-4x-may-be-too-high/</link>
+            <guid isPermaLink="false">https://cryptoslate.com/us-banks-are-pushing-for-stricter-crypto-leverage-limits-and-even-4x-may-be-too-high/</guid>
+            <category><![CDATA[CryptoSlate]]></category>
+            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 17:00:59 GMT</pubDate>
+            <dc:source>CryptoSlate</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks]]></title>
+            <description><![CDATA[A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]...]]></description>
+            <link>https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/</link>
+            <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/</guid>
+            <category><![CDATA[Bleeping Computer]]></category>
+            <dc:creator><![CDATA[Bleeping Computer]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 16:18:25 GMT</pubDate>
+            <dc:source>Bleeping Computer</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC]]></title>
+            <description><![CDATA[Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.
+
+Those ...]]></description>
+            <link>https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html</link>
+            <guid isPermaLink="false">https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html</guid>
+            <category><![CDATA[The Hacker News]]></category>
+            <dc:creator><![CDATA[The Hacker News]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 16:10:25 GMT</pubDate>
+            <dc:source>The Hacker News</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Trend Micro discloses data breach after NemesIIS attacks]]></title>
+            <description><![CDATA[Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partne...]]></description>
+            <link>https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/</link>
+            <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/</guid>
+            <category><![CDATA[Bleeping Computer]]></category>
+            <dc:creator><![CDATA[Bleeping Computer]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 16:00:30 GMT</pubDate>
+            <dc:source>Bleeping Computer</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
+        <item>
+            <title><![CDATA[Ethereum Price Analysis: What’s Next for ETH as Whales Stay Quiet and Retail Dominates Futures?]]></title>
+            <description><![CDATA[Ethereum remains under heavy selling pressure after failing to sustain its recovery above the $1.5K region. The broader trend is still bearish, but the price is approaching the lower boundary of a des...]]></description>
+            <link>https://cryptopotato.com/ethereum-price-analysis-whats-next-for-eth-as-whales-stay-quiet-and-retail-dominates-futures/</link>
+            <guid isPermaLink="false">https://cryptopotato.com/ethereum-price-analysis-whats-next-for-eth-as-whales-stay-quiet-and-retail-dominates-futures/</guid>
+            <category><![CDATA[CryptoPotato]]></category>
+            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 15:46:18 GMT</pubDate>
+            <dc:source>CryptoPotato</dc:source>
+            <dc:date>2026-12-15</dc:date>
+        </item>
         <item>
             <title><![CDATA[Cloud security: Credentials can be rotated, but trust can't]]></title>
             <description><![CDATA[The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insuff...]]></description>
@@ -24,19 +466,6 @@
             <dc:creator><![CDATA[Bleeping Computer]]></dc:creator>
             <pubDate>Tue, 15 Dec 2026 15:01:11 GMT</pubDate>
             <dc:source>Bleeping Computer</dc:source>
-            <dc:date>2026-12-15</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed]]></title>
-            <description><![CDATA[Japan’s inflation report will land during Thursday’s U.S. equity postmarket, 15 hours before Nasdaq reopens options on BlackRock’s Bitcoin ETF.
-Read the full story on CryptoSlate
-Understand the crypto...]]></description>
-            <link>https://cryptoslate.com/bitcoin-fell-below-44000-while-nasdaqs-ibit-options-were-closed/</link>
-            <guid isPermaLink="false">https://cryptoslate.com/bitcoin-fell-below-44000-while-nasdaqs-ibit-options-were-closed/</guid>
-            <category><![CDATA[CryptoSlate]]></category>
-            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 15:00:10 GMT</pubDate>
-            <dc:source>CryptoSlate</dc:source>
             <dc:date>2026-12-15</dc:date>
         </item>
         <item>
@@ -83,19 +512,6 @@ The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, alon
             <dc:creator><![CDATA[The Hacker News]]></dc:creator>
             <pubDate>Tue, 15 Dec 2026 14:27:17 GMT</pubDate>
             <dc:source>The Hacker News</dc:source>
-            <dc:date>2026-12-15</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Solana takes another major step toward quantum resistance ahead of its March 2027 deadline]]></title>
-            <description><![CDATA[Squads has shown Falcon-512 approvals on mainnet, and an open proposal would let fee payers use post-quantum signatures.
-Read the full story on CryptoSlate
-Understand the crypto stories that matter an...]]></description>
-            <link>https://cryptoslate.com/solana-takes-another-major-step-toward-quantum-resistance-ahead-of-its-march-2027-deadline/</link>
-            <guid isPermaLink="false">https://cryptoslate.com/solana-takes-another-major-step-toward-quantum-resistance-ahead-of-its-march-2027-deadline/</guid>
-            <category><![CDATA[CryptoSlate]]></category>
-            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 14:00:49 GMT</pubDate>
-            <dc:source>CryptoSlate</dc:source>
             <dc:date>2026-12-15</dc:date>
         </item>
         <item>
@@ -198,16 +614,14 @@ Understand the crypto stories that matter an...]]></description>
             <dc:date>2026-12-15</dc:date>
         </item>
         <item>
-            <title><![CDATA[Bitcoin crashes below $45,000 as Hyperliquid whales bet on further downside]]></title>
-            <description><![CDATA[Corvan and Liqwall each counted about $121 million on the venue, with different daily totals putting its share at 45% to about 50%.
-Read the full story on CryptoSlate
-Understand the crypto stories tha...]]></description>
-            <link>https://cryptoslate.com/bitcoin-crashes-below-45000-as-hyperliquid-whales-bet-on-further-downside/</link>
-            <guid isPermaLink="false">https://cryptoslate.com/bitcoin-crashes-below-45000-as-hyperliquid-whales-bet-on-further-downside/</guid>
-            <category><![CDATA[CryptoSlate]]></category>
-            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 12:50:06 GMT</pubDate>
-            <dc:source>CryptoSlate</dc:source>
+            <title><![CDATA[LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny]]></title>
+            <description><![CDATA[Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations....]]></description>
+            <link>https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses</link>
+            <guid isPermaLink="false">https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses</guid>
+            <category><![CDATA[Dark Reading]]></category>
+            <dc:creator><![CDATA[Dark Reading]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 13:00:00 GMT</pubDate>
+            <dc:source>Dark Reading</dc:source>
             <dc:date>2026-12-15</dc:date>
         </item>
         <item>
@@ -279,19 +693,6 @@ The vulnerability in question is CVE...]]></description>
             <dc:date>2026-12-15</dc:date>
         </item>
         <item>
-            <title><![CDATA[Bitcoin’s quantum migration has a 1.7 million BTC problem]]></title>
-            <description><![CDATA[Previously spent addresses accounted for about 91% of the 30-day decline, while nearly 1.7 million BTC stayed in pay-to-public-key outputs.
-Read the full story on CryptoSlate
-Understand the crypto sto...]]></description>
-            <link>https://cryptoslate.com/bitcoins-quantum-migration-has-a-1-7-million-btc-problem/</link>
-            <guid isPermaLink="false">https://cryptoslate.com/bitcoins-quantum-migration-has-a-1-7-million-btc-problem/</guid>
-            <category><![CDATA[CryptoSlate]]></category>
-            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 11:30:48 GMT</pubDate>
-            <dc:source>CryptoSlate</dc:source>
-            <dc:date>2026-12-15</dc:date>
-        </item>
-        <item>
             <title><![CDATA[Woolworths reports $180 million sales loss after cyberattacks]]></title>
             <description><![CDATA[Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]...]]></description>
             <link>https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/</link>
@@ -328,8 +729,8 @@ Understand the crypto sto...]]></description>
             <dc:date>2026-12-15</dc:date>
         </item>
         <item>
-            <title><![CDATA[Live updates: Bitcoin trading near $45,000, recovering from overnight plunge]]></title>
-            <description><![CDATA[U.S. stocks are set to rebound from big losses on Monday, while crypto remains under pressure....]]></description>
+            <title><![CDATA[Live updates: Bitcoin stays under pressure as risk assets continue to sell off]]></title>
+            <description><![CDATA[U.S. producer price data showed some improvement from October, but not enough to shake the Fed from its intention to continue tightening monetary policy....]]></description>
             <link>https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain</link>
             <guid isPermaLink="false">https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain</guid>
             <category><![CDATA[Coindesk]]></category>
@@ -347,19 +748,6 @@ Understand the crypto sto...]]></description>
             <dc:creator><![CDATA[Coindesk]]></dc:creator>
             <pubDate>Tue, 15 Dec 2026 10:21:44 GMT</pubDate>
             <dc:source>Coindesk</dc:source>
-            <dc:date>2026-12-15</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Trezor says thousands more customers were exposed but its website still tells some they are safe]]></title>
-            <description><![CDATA[Trezor says data from some orders placed through Dec. 4 was exposed, despite a Nov. 7 cutoff in the same notice.
-Read the full story on CryptoSlate
-Understand the crypto stories that matter and what t...]]></description>
-            <link>https://cryptoslate.com/trezor-says-thousands-more-customers-were-exposed-but-its-website-still-tells-some-they-are-safe/</link>
-            <guid isPermaLink="false">https://cryptoslate.com/trezor-says-thousands-more-customers-were-exposed-but-its-website-still-tells-some-they-are-safe/</guid>
-            <category><![CDATA[CryptoSlate]]></category>
-            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 10:20:51 GMT</pubDate>
-            <dc:source>CryptoSlate</dc:source>
             <dc:date>2026-12-15</dc:date>
         </item>
         <item>
@@ -406,19 +794,6 @@ The worm, according to ESET, ex...]]></description>
             <dc:creator><![CDATA[The Hacker News]]></dc:creator>
             <pubDate>Tue, 15 Dec 2026 09:27:30 GMT</pubDate>
             <dc:source>The Hacker News</dc:source>
-            <dc:date>2026-12-15</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[The next generation of crypto speculators may no longer need altcoins]]></title>
-            <description><![CDATA[Among young adults in a matched Fed sample, 34 began reporting crypto investment in 2025 and 34 stopped.
-Read the full story on CryptoSlate
-Understand the crypto stories that matter and what to watch ...]]></description>
-            <link>https://cryptoslate.com/the-next-generation-of-crypto-speculators-may-no-longer-need-altcoins/</link>
-            <guid isPermaLink="false">https://cryptoslate.com/the-next-generation-of-crypto-speculators-may-no-longer-need-altcoins/</guid>
-            <category><![CDATA[CryptoSlate]]></category>
-            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 09:10:52 GMT</pubDate>
-            <dc:source>CryptoSlate</dc:source>
             <dc:date>2026-12-15</dc:date>
         </item>
         <item>
@@ -501,19 +876,6 @@ The add-ons, availab...]]></description>
             <dc:date>2026-12-15</dc:date>
         </item>
         <item>
-            <title><![CDATA[Bittensor’s answer to quantum computing creates a new centralization risk for TAO holders]]></title>
-            <description><![CDATA[Root can halt legacy spending and assign replacement keys, while owners with compatible proofs have a way to regain access themselves.
-Read the full story on CryptoSlate
-Understand the crypto stories ...]]></description>
-            <link>https://cryptoslate.com/bittensors-answer-to-quantum-computing-creates-a-new-centralization-risk-for-tao-holders/</link>
-            <guid isPermaLink="false">https://cryptoslate.com/bittensors-answer-to-quantum-computing-creates-a-new-centralization-risk-for-tao-holders/</guid>
-            <category><![CDATA[CryptoSlate]]></category>
-            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 07:30:57 GMT</pubDate>
-            <dc:source>CryptoSlate</dc:source>
-            <dc:date>2026-12-15</dc:date>
-        </item>
-        <item>
             <title><![CDATA[Barnes & Noble discloses data breach exposing customer info]]></title>
             <description><![CDATA[US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]...]]></description>
             <link>https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</link>
@@ -547,19 +909,6 @@ Understand the crypto stories ...]]></description>
             <dc:date>2026-12-15</dc:date>
         </item>
         <item>
-            <title><![CDATA[Chinese PhD student claims he cracked an AI architecture that could help robots learn and act]]></title>
-            <description><![CDATA[His published robotics experiments give researchers a baseline for judging what a release would add.
-Read the full story on CryptoSlate
-Understand the crypto stories that matter and what to watch next...]]></description>
-            <link>https://cryptoslate.com/chinese-phd-student-claims-he-cracked-an-ai-architecture-that-could-help-robots-learn-and-act/</link>
-            <guid isPermaLink="false">https://cryptoslate.com/chinese-phd-student-claims-he-cracked-an-ai-architecture-that-could-help-robots-learn-and-act/</guid>
-            <category><![CDATA[CryptoSlate]]></category>
-            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 05:20:27 GMT</pubDate>
-            <dc:source>CryptoSlate</dc:source>
-            <dc:date>2026-12-15</dc:date>
-        </item>
-        <item>
             <title><![CDATA[XRPL Records Fastest Network Upgrade as 100% of dUNL Validators Adopt Version 3.5.0]]></title>
             <description><![CDATA[The upgrade includes fixes affecting AMM liquidity tokens, escrow conditions, payment channels, and multi-purpose token calculations....]]></description>
             <link>https://cryptopotato.com/xrpl-records-fastest-network-upgrade-as-100-of-dunl-validators-adopt-version-3-5-0/</link>
@@ -579,32 +928,6 @@ Understand the crypto stories that matter and what to watch next...]]></descript
             <dc:creator><![CDATA[Coindesk]]></dc:creator>
             <pubDate>Tue, 15 Dec 2026 04:42:43 GMT</pubDate>
             <dc:source>Coindesk</dc:source>
-            <dc:date>2026-12-15</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Bitcoin home miners could bypass mining pools with a new proposal]]></title>
-            <description><![CDATA[Stratum Local gives compatible rigs a way to mine from their operator’s own block template, with Bitaxe tests and an experimental Avalon client.
-Read the full story on CryptoSlate
-Understand the crypt...]]></description>
-            <link>https://cryptoslate.com/bitcoin-home-miners-could-bypass-mining-pools-with-a-new-proposal/</link>
-            <guid isPermaLink="false">https://cryptoslate.com/bitcoin-home-miners-could-bypass-mining-pools-with-a-new-proposal/</guid>
-            <category><![CDATA[CryptoSlate]]></category>
-            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 03:10:25 GMT</pubDate>
-            <dc:source>CryptoSlate</dc:source>
-            <dc:date>2026-12-15</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Businesses using multiple AI models may be diversifying less than they think]]></title>
-            <description><![CDATA[Google is adding Claude to its business assistant as a preprint finds 18 direct data or labor suppliers shared by Google and OpenAI.
-Read the full story on CryptoSlate
-Understand the crypto stories th...]]></description>
-            <link>https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/</link>
-            <guid isPermaLink="false">https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/</guid>
-            <category><![CDATA[CryptoSlate]]></category>
-            <dc:creator><![CDATA[CryptoSlate]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 01:50:57 GMT</pubDate>
-            <dc:source>CryptoSlate</dc:source>
             <dc:date>2026-12-15</dc:date>
         </item>
         <item>
@@ -773,17 +1096,6 @@ Understand the crypto stories th...]]></description>
             <dc:date>2026-12-14</dc:date>
         </item>
         <item>
-            <title><![CDATA[Microsoft’s NemesIIS nightmare deepens as ransomware crews pile on]]></title>
-            <description><![CDATA[Carly Page reports: Microsoft’s NemesIIS vulnerability is now being exploited to deploy ransomware, while separate research suggests dozens of US government organizations have already fallen victim to...]]></description>
-            <link>https://databreaches.net/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-on/</link>
-            <guid isPermaLink="false">https://databreaches.net/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-on/</guid>
-            <category><![CDATA[DataBreaches.net]]></category>
-            <dc:creator><![CDATA[DataBreaches.net]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 17:35:50 GMT</pubDate>
-            <dc:source>DataBreaches.net</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
             <title><![CDATA[Mega Bullish Bitcoin Prediction Amid Market Chaos: Why This Analyst Still Sees $1M BTC?]]></title>
             <description><![CDATA[A rare buying opportunity or more pain ahead for BTC?...]]></description>
             <link>https://cryptopotato.com/mega-bullish-bitcoin-prediction-amid-market-chaos-why-this-analyst-still-sees-1m-btc/</link>
@@ -929,17 +1241,6 @@ Attackers used a plugin’s own notice board to spread malicious code. A cloud s
             <dc:date>2026-12-14</dc:date>
         </item>
         <item>
-            <title><![CDATA[Backup is now a security control: Building the 2027 MSP stack]]></title>
-            <description><![CDATA[Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrati...]]></description>
-            <link>https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/</link>
-            <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/</guid>
-            <category><![CDATA[Bleeping Computer]]></category>
-            <dc:creator><![CDATA[Bleeping Computer]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 15:01:11 GMT</pubDate>
-            <dc:source>Bleeping Computer</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
             <title><![CDATA[Drake Loses Big Crypto Bet as Anthony Joshua Beats Tyson Fury: Details Inside]]></title>
             <description><![CDATA[Backing "The Gypsy King" turned out to be the wrong call....]]></description>
             <link>https://cryptopotato.com/drake-loses-big-crypto-bet-as-anthony-joshua-beats-tyson-fury-details-inside/</link>
@@ -970,17 +1271,6 @@ Attackers used a plugin’s own notice board to spread malicious code. A cloud s
             <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
             <pubDate>Mon, 14 Dec 2026 14:19:50 GMT</pubDate>
             <dc:source>CryptoPotato</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails]]></title>
-            <description><![CDATA[Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]...]]></description>
-            <link>https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/</link>
-            <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/</guid>
-            <category><![CDATA[Bleeping Computer]]></category>
-            <dc:creator><![CDATA[Bleeping Computer]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 14:04:56 GMT</pubDate>
-            <dc:source>Bleeping Computer</dc:source>
             <dc:date>2026-12-14</dc:date>
         </item>
         <item>
@@ -1028,17 +1318,6 @@ Attackers used a plugin’s own notice board to spread malicious code. A cloud s
             <dc:date>2026-12-14</dc:date>
         </item>
         <item>
-            <title><![CDATA[Microsoft: Windows Server 2016 reaches end of support next month]]></title>
-            <description><![CDATA[Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]...]]></description>
-            <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/</link>
-            <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/</guid>
-            <category><![CDATA[Bleeping Computer]]></category>
-            <dc:creator><![CDATA[Bleeping Computer]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 12:53:26 GMT</pubDate>
-            <dc:source>Bleeping Computer</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
             <title><![CDATA[Ripple’s David Schwartz Tells Critics to ‘Accept Reality’ After Bitcoin Creator Claims]]></title>
             <description><![CDATA[Ripple’s David Schwartz defended XRP’s original design after renewed speculation that he created Bitcoin. Schwartz acknowledged that Bitcoin’s simpler design gives it certain security advantages.…...]]></description>
             <link>https://www.ccn.com/news/crypto/ripples-david-schwartz-critics-accept-reality-bitcoin-creator/</link>
@@ -1083,17 +1362,6 @@ Attackers used a plugin’s own notice board to spread malicious code. A cloud s
             <dc:date>2026-12-14</dc:date>
         </item>
         <item>
-            <title><![CDATA[Microsoft says December security updates may fail on some PCs]]></title>
-            <description><![CDATA[Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]...]]></description>
-            <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/</link>
-            <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/</guid>
-            <category><![CDATA[Bleeping Computer]]></category>
-            <dc:creator><![CDATA[Bleeping Computer]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 11:46:23 GMT</pubDate>
-            <dc:source>Bleeping Computer</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
             <title><![CDATA[Your CI/CD Pipeline Has Production Access. Who Controls It?]]></title>
             <description><![CDATA[CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should b...]]></description>
             <link>https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</link>
@@ -1103,272 +1371,6 @@ Attackers used a plugin’s own notice board to spread malicious code. A cloud s
             <pubDate>Mon, 14 Dec 2026 11:40:03 GMT</pubDate>
             <dc:source>The Hacker News</dc:source>
             <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures]]></title>
-            <description><![CDATA[A former Binance investigator told WuBlockchain that the exchange detected signs of intrusion on April 13, 2019. This was more than three weeks before hackers…...]]></description>
-            <link>https://www.ccn.com/news/crypto/binance-2019-7000-btc-hack-security-failures/</link>
-            <guid isPermaLink="false">https://www.ccn.com/news/crypto/binance-2019-7000-btc-hack-security-failures/</guid>
-            <category><![CDATA[CNN.com - Crypto News]]></category>
-            <dc:creator><![CDATA[CNN.com - Crypto News]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 11:32:16 GMT</pubDate>
-            <dc:source>CNN.com - Crypto News</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports]]></title>
-            <description><![CDATA[Despite Western sanctions, A7 expanded its operations using crypto exchanges in Kyrgyzstan and Hong Kong....]]></description>
-            <link>https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports</link>
-            <guid isPermaLink="false">https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports</guid>
-            <category><![CDATA[Coindesk]]></category>
-            <dc:creator><![CDATA[Coindesk]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 10:54:44 GMT</pubDate>
-            <dc:source>Coindesk</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Bitcoin Breaks 9-Week Losing Run, but Recovery Faces Major Tests]]></title>
-            <description><![CDATA[BTC briefly approached $51,000 before sellers pushed it lower, leaving the market's average acquisition cost above last week's close....]]></description>
-            <link>https://cryptopotato.com/bitcoin-breaks-9-week-losing-run-but-recovery-faces-major-tests/</link>
-            <guid isPermaLink="false">https://cryptopotato.com/bitcoin-breaks-9-week-losing-run-but-recovery-faces-major-tests/</guid>
-            <category><![CDATA[CryptoPotato]]></category>
-            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 10:40:54 GMT</pubDate>
-            <dc:source>CryptoPotato</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Deloitte discloses data breach affecting employee payroll info]]></title>
-            <description><![CDATA[Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]...]]></description>
-            <link>https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/</link>
-            <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/</guid>
-            <category><![CDATA[Bleeping Computer]]></category>
-            <dc:creator><![CDATA[Bleeping Computer]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 10:40:07 GMT</pubDate>
-            <dc:source>Bleeping Computer</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead]]></title>
-            <description><![CDATA[Your look at what's coming in the week starting Dec. 14....]]></description>
-            <link>https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead</link>
-            <guid isPermaLink="false">https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead</guid>
-            <category><![CDATA[Coindesk]]></category>
-            <dc:creator><![CDATA[Coindesk]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 10:16:02 GMT</pubDate>
-            <dc:source>Coindesk</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly]]></title>
-            <description><![CDATA[The bond market continued to rally even as the Fed showed no sign of backing down from its hawkishness....]]></description>
-            <link>https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak</link>
-            <guid isPermaLink="false">https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak</guid>
-            <category><![CDATA[Coindesk]]></category>
-            <dc:creator><![CDATA[Coindesk]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 10:09:04 GMT</pubDate>
-            <dc:source>Coindesk</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers]]></title>
-            <description><![CDATA[Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Inte...]]></description>
-            <link>https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html</link>
-            <guid isPermaLink="false">https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html</guid>
-            <category><![CDATA[The Hacker News]]></category>
-            <dc:creator><![CDATA[The Hacker News]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 10:03:00 GMT</pubDate>
-            <dc:source>The Hacker News</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[The New Era in Crypto Trading: AI, Automation, and Emerging Markets With PrimeXBT]]></title>
-            <description><![CDATA[Crypto trading has evolved significantly in recent years. What started as a market focused almost entirely on buying and holding digital assets has expanded into a much broader ecosystem that includes...]]></description>
-            <link>https://cryptopotato.com/the-new-era-in-crypto-trading-ai-automation-and-emerging-markets-with-primexbt/</link>
-            <guid isPermaLink="false">https://cryptopotato.com/the-new-era-in-crypto-trading-ai-automation-and-emerging-markets-with-primexbt/</guid>
-            <category><![CDATA[CryptoPotato]]></category>
-            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 09:31:30 GMT</pubDate>
-            <dc:source>CryptoPotato</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[CRO and PI Defy Latest Altcoin Slumber, BTC Slips to $47K: Market Watch]]></title>
-            <description><![CDATA[PIEVERSE is the other notable gainer over the past day....]]></description>
-            <link>https://cryptopotato.com/cro-and-pi-defy-latest-altcoin-slumber-btc-slips-to-47k-market-watch/</link>
-            <guid isPermaLink="false">https://cryptopotato.com/cro-and-pi-defy-latest-altcoin-slumber-btc-slips-to-47k-market-watch/</guid>
-            <category><![CDATA[CryptoPotato]]></category>
-            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 09:29:08 GMT</pubDate>
-            <dc:source>CryptoPotato</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027]]></title>
-            <description><![CDATA[The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027.
-
-"Effective 1 Jan...]]></description>
-            <link>https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html</link>
-            <guid isPermaLink="false">https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html</guid>
-            <category><![CDATA[The Hacker News]]></category>
-            <dc:creator><![CDATA[The Hacker News]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 09:28:23 GMT</pubDate>
-            <dc:source>The Hacker News</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[AI chip-backed debt climbs to $232 billion as tech stocks tumble]]></title>
-            <description><![CDATA[SpaceX and Anthropic went public this year and are behind two of the largest chip financing deals, while markets now see an over 80% chance of a January Fed interest-rate increase....]]></description>
-            <link>https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble</link>
-            <guid isPermaLink="false">https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble</guid>
-            <category><![CDATA[Coindesk]]></category>
-            <dc:creator><![CDATA[Coindesk]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 09:14:58 GMT</pubDate>
-            <dc:source>Coindesk</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[AI Could Destroy 90% of Vitalik’s Net Worth if Ethereum Breaks, but He’s Not Selling]]></title>
-            <description><![CDATA[He also compared a potential breakdown of the banking system to a meltdown in crypto....]]></description>
-            <link>https://cryptopotato.com/ai-could-destroy-90-of-vitaliks-net-worth-if-ethereum-breaks-but-hes-not-selling/</link>
-            <guid isPermaLink="false">https://cryptopotato.com/ai-could-destroy-90-of-vitaliks-net-worth-if-ethereum-breaks-but-hes-not-selling/</guid>
-            <category><![CDATA[CryptoPotato]]></category>
-            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 08:18:39 GMT</pubDate>
-            <dc:source>CryptoPotato</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex]]></title>
-            <description><![CDATA[Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools...]]></description>
-            <link>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</link>
-            <guid isPermaLink="false">https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</guid>
-            <category><![CDATA[The Hacker News]]></category>
-            <dc:creator><![CDATA[The Hacker News]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 07:57:25 GMT</pubDate>
-            <dc:source>The Hacker News</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees]]></title>
-            <description><![CDATA[Nearly all of the activity in the historic block came from automated batch-minting of a single Runes memecoin at rock-bottom fee rates....]]></description>
-            <link>https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees</link>
-            <guid isPermaLink="false">https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees</guid>
-            <category><![CDATA[Coindesk]]></category>
-            <dc:creator><![CDATA[Coindesk]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 07:54:15 GMT</pubDate>
-            <dc:source>Coindesk</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches]]></title>
-            <description><![CDATA[Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtua...]]></description>
-            <link>https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</link>
-            <guid isPermaLink="false">https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</guid>
-            <category><![CDATA[The Hacker News]]></category>
-            <dc:creator><![CDATA[The Hacker News]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 07:48:35 GMT</pubDate>
-            <dc:source>The Hacker News</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Pi Network’s PI Pumps 15% With No Clear Catalyst: What We Know and What We Don’t]]></title>
-            <description><![CDATA[Is this another impressive but brief pump or will PI's recovery endure this time?...]]></description>
-            <link>https://cryptopotato.com/pi-networks-pi-pumps-15-with-no-clear-catalyst-what-we-know-and-what-we-dont/</link>
-            <guid isPermaLink="false">https://cryptopotato.com/pi-networks-pi-pumps-15-with-no-clear-catalyst-what-we-know-and-what-we-dont/</guid>
-            <category><![CDATA[CryptoPotato]]></category>
-            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 07:30:13 GMT</pubDate>
-            <dc:source>CryptoPotato</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Bitcoin Faces Another Big Week: 5 Events That Could Move Crypto Markets (Dec 14-18)]]></title>
-            <description><![CDATA[More inflation data, consumer spending, Fed commentary, and another explosive Nvidia-related Senate hearing are all ahead....]]></description>
-            <link>https://cryptopotato.com/bitcoin-faces-another-big-week-5-events-that-could-move-crypto-markets-dec-14-18/</link>
-            <guid isPermaLink="false">https://cryptopotato.com/bitcoin-faces-another-big-week-5-events-that-could-move-crypto-markets-dec-14-18/</guid>
-            <category><![CDATA[CryptoPotato]]></category>
-            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 07:01:12 GMT</pubDate>
-            <dc:source>CryptoPotato</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Bitcoin’s forced selling is over, says analyst who called the crash from $126,000]]></title>
-            <description><![CDATA[Renewed ETF inflows and declining implied volatility suggest the worst may be behind us, 10x Research said....]]></description>
-            <link>https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000</link>
-            <guid isPermaLink="false">https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000</guid>
-            <category><![CDATA[Coindesk]]></category>
-            <dc:creator><![CDATA[Coindesk]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 06:29:54 GMT</pubDate>
-            <dc:source>Coindesk</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns]]></title>
-            <description><![CDATA[BitGo CEO Mike Belshe warns that SHRINCS, a leading post-quantum proposal, could weaken Bitcoin by making wallet security depend on flawlessly tracking every one-time key....]]></description>
-            <link>https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns</link>
-            <guid isPermaLink="false">https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns</guid>
-            <category><![CDATA[Coindesk]]></category>
-            <dc:creator><![CDATA[Coindesk]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 05:16:13 GMT</pubDate>
-            <dc:source>Coindesk</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak]]></title>
-            <description><![CDATA[XRP's price is in the green weekly, while SOL couldn't keep up....]]></description>
-            <link>https://cryptopotato.com/xrp-etfs-see-biggest-outflows-since-january-as-sol-funds-extend-red-streak/</link>
-            <guid isPermaLink="false">https://cryptopotato.com/xrp-etfs-see-biggest-outflows-since-january-as-sol-funds-extend-red-streak/</guid>
-            <category><![CDATA[CryptoPotato]]></category>
-            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 05:08:40 GMT</pubDate>
-            <dc:source>CryptoPotato</dc:source>
-            <dc:date>2026-12-14</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Optimism Cuts About Half Its Staff, Says Laid-Off OP Labs Engineer]]></title>
-            <description><![CDATA[Optimism's ZK proofs for fast withdrawals were two days from going live when the Ethereum Foundation flagged the BN254 curve as insecure....]]></description>
-            <link>https://cryptopotato.com/optimism-cuts-about-half-its-staff-says-laid-off-op-labs-engineer/</link>
-            <guid isPermaLink="false">https://cryptopotato.com/optimism-cuts-about-half-its-staff-says-laid-off-op-labs-engineer/</guid>
-            <category><![CDATA[CryptoPotato]]></category>
-            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
-            <pubDate>Sun, 13 Dec 2026 22:44:38 GMT</pubDate>
-            <dc:source>CryptoPotato</dc:source>
-            <dc:date>2026-12-13</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Tokenized Stocks Face New Test in 2027 as Analyst Flags Key Hurdles]]></title>
-            <description><![CDATA[Tokenized stocks may need deeper ties to brokers and traditional exchanges before attracting mainstream issuers....]]></description>
-            <link>https://cryptopotato.com/tokenized-stocks-face-new-test-in-2027-as-analyst-flags-key-hurdles/</link>
-            <guid isPermaLink="false">https://cryptopotato.com/tokenized-stocks-face-new-test-in-2027-as-analyst-flags-key-hurdles/</guid>
-            <category><![CDATA[CryptoPotato]]></category>
-            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
-            <pubDate>Sun, 13 Dec 2026 20:18:14 GMT</pubDate>
-            <dc:source>CryptoPotato</dc:source>
-            <dc:date>2026-12-13</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Kalshi asks SCOTUS not to step in yet: State of Crypto]]></title>
-            <description><![CDATA[The prediction market provider said new CFTC rules should send some of the legal cases it's involved in back to appellate courts, though multiple states have now asked the Supreme Court to step in....]]></description>
-            <link>https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto</link>
-            <guid isPermaLink="false">https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto</guid>
-            <category><![CDATA[Coindesk]]></category>
-            <dc:creator><![CDATA[Coindesk]]></dc:creator>
-            <pubDate>Sun, 13 Dec 2026 19:30:00 GMT</pubDate>
-            <dc:source>Coindesk</dc:source>
-            <dc:date>2026-12-13</dc:date>
-        </item>
-        <item>
-            <title><![CDATA[Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch]]></title>
-            <description><![CDATA[Goldman Sachs pulled its ETF after numerous delays....]]></description>
-            <link>https://cryptopotato.com/why-goldman-sachs-quietly-pulled-the-plug-on-its-bitcoin-etf-just-before-launch/</link>
-            <guid isPermaLink="false">https://cryptopotato.com/why-goldman-sachs-quietly-pulled-the-plug-on-its-bitcoin-etf-just-before-launch/</guid>
-            <category><![CDATA[CryptoPotato]]></category>
-            <dc:creator><![CDATA[CryptoPotato]]></dc:creator>
-            <pubDate>Sun, 13 Dec 2026 18:25:19 GMT</pubDate>
-            <dc:source>CryptoPotato</dc:source>
-            <dc:date>2026-12-13</dc:date>
         </item>
     </channel>
 </rss>
